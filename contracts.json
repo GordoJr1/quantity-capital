@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29T23:16:51Z",
+  "generated": "2026-11-30T12:19:22Z",
   "source": "USAspending API v2 spending_by_award",
   "date_type": "date_signed",
   "award_types": [
@@ -13,8 +13,8 @@
     "unlinked": 10000000
   },
   "window": {
-    "start": "2026-11-16",
-    "end": "2026-11-29"
+    "start": "2026-11-17",
+    "end": "2026-11-30"
   },
   "trailing_days": 365,
   "counts": {
@@ -1510,133 +1510,6 @@
       "source": "usaspending"
     },
     {
-      "date": "2026-10-30",
-      "agency": "DOD",
-      "branch": "Army",
-      "recipient": "AECOM Technical Services Inc.",
-      "ticker": "ACM",
-      "amount": 238000000.0,
-      "ceiling": true,
-      "obligated": null,
-      "n_awardees": 10,
-      "mod": false,
-      "fms": false,
-      "contract": "W91238-27-D-A001",
-      "cap_pct": null,
-      "cap_asof": null,
-      "url": "https://www.war.gov/News/Contracts/Contract/Article/4638054/contracts-for-oct-30-2026/",
-      "description": "will compete for each order of the $238,000,000 firm-fixed-price, indefinite-delivery/indefinite-quantity contract for architectural and engineering services,\u2026",
-      "source": "dod_announcement"
-    },
-    {
-      "date": "2026-10-30",
-      "agency": "DOD",
-      "branch": "Navy",
-      "recipient": "Bell Textron Inc.",
-      "ticker": "TXT",
-      "amount": 114692840.0,
-      "ceiling": false,
-      "obligated": 114692840.0,
-      "mod": true,
-      "fms": false,
-      "contract": "N0001926C0140",
-      "cap_pct": 0.824,
-      "cap_asof": "2026-11-27",
-      "url": "https://www.war.gov/News/Contracts/Contract/Article/4638054/contracts-for-oct-30-2026/",
-      "description": "is awarded a $114,692,840 fixed-price-incentive, firm-fixed-price, and cost-plus-fixed-fee modification (P00001) to a previously awarded contract (N0001926C014\u2026",
-      "source": "dod_announcement"
-    },
-    {
-      "date": "2026-10-30",
-      "agency": "DOD",
-      "branch": "Air Force",
-      "recipient": "Lockheed Martin Corp.",
-      "ticker": "LMT",
-      "amount": 95000000.0,
-      "ceiling": false,
-      "obligated": 95000000.0,
-      "mod": true,
-      "fms": false,
-      "contract": "FA8807-18-C-0009",
-      "cap_pct": 0.068,
-      "cap_asof": "2026-11-27",
-      "url": "https://www.war.gov/News/Contracts/Contract/Article/4638054/contracts-for-oct-30-2026/",
-      "description": "has been awarded a $95,000,000 modification (P00208) to previously awarded contract FA8807-18-C-0009 for fully funding the Zero Buy request for equitable adjus\u2026",
-      "source": "dod_announcement"
-    },
-    {
-      "date": "2026-10-30",
-      "agency": "DOD",
-      "branch": "Air Force",
-      "recipient": "Pratt & Whitney",
-      "ticker": "RTX",
-      "amount": 25193724.0,
-      "ceiling": false,
-      "obligated": 0.0,
-      "mod": false,
-      "fms": false,
-      "contract": "FA8252-27-D-B001",
-      "cap_pct": 0.009,
-      "cap_asof": "2026-11-27",
-      "url": "https://www.war.gov/News/Contracts/Contract/Article/4638054/contracts-for-oct-30-2026/",
-      "description": "has been awarded a $25,193,724 ceiling cost-plus-fixed-fee contract for the component improvement program for secondary power systems and small gas turbine eng\u2026",
-      "source": "dod_announcement"
-    },
-    {
-      "date": "2026-10-30",
-      "agency": "DOD",
-      "branch": "Navy",
-      "recipient": "The Boeing Co.",
-      "ticker": "BA",
-      "amount": 23805339.0,
-      "ceiling": false,
-      "obligated": 23805339.0,
-      "mod": true,
-      "fms": false,
-      "contract": "N0001925F0280",
-      "cap_pct": 0.018,
-      "cap_asof": "2026-11-27",
-      "url": "https://www.war.gov/News/Contracts/Contract/Article/4638054/contracts-for-oct-30-2026/",
-      "description": "is awarded a $23,805,339 firm-fixed-price modification (P00004) to previously issued delivery order (N0001925F0280) against basic ordering agreement (N0001921G\u2026",
-      "source": "dod_announcement"
-    },
-    {
-      "date": "2026-10-30",
-      "agency": "DOD",
-      "branch": "Navy",
-      "recipient": "Lockheed Martin, Mission Systems and Training",
-      "ticker": "LMT",
-      "amount": 13444766.0,
-      "ceiling": false,
-      "obligated": 13444766.0,
-      "mod": false,
-      "fms": false,
-      "contract": "N6278626F1000",
-      "cap_pct": 0.01,
-      "cap_asof": "2026-11-27",
-      "url": "https://www.war.gov/News/Contracts/Contract/Article/4638054/contracts-for-oct-30-2026/",
-      "description": "is awarded a $13,444,766 cost-plus-award-fee order (N6278626F1000) against the previously awarded basic ordering agreement (N00024-19-G-2319) to provide engine\u2026",
-      "source": "dod_announcement"
-    },
-    {
-      "date": "2026-10-30",
-      "agency": "DOD",
-      "branch": "Army",
-      "recipient": "Lockheed Martin Corp.",
-      "ticker": "LMT",
-      "amount": 10439315.0,
-      "ceiling": false,
-      "obligated": 10439315.0,
-      "mod": false,
-      "fms": false,
-      "contract": "W31P4Q-27-F-A004",
-      "cap_pct": 0.007,
-      "cap_asof": "2026-11-27",
-      "url": "https://www.war.gov/News/Contracts/Contract/Article/4638054/contracts-for-oct-30-2026/",
-      "description": "was awarded a $10,439,315 cost-plus-incentive-fee contract to provide Phased Array Tracking to Intercept of Target (PATRIOT) Advanced Capability-3 guidance pro\u2026",
-      "source": "dod_announcement"
-    },
-    {
       "date": "2026-10-29",
       "agency": "Justice",
       "recipient": "MCKESSON CORPORATION",
@@ -2942,27 +2815,6 @@
   ],
   "upcoming": [
     {
-      "deadline": "2026-11-29",
-      "agency": "DEPT OF DEFENSE",
-      "description": "81--CONTAINER,DEPLOYABLE B",
-      "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/f7235471b8a54085ab6fe4c9183a82e1/view"
-    },
-    {
-      "deadline": "2026-11-29",
-      "agency": "DEPT OF DEFENSE",
-      "description": "Notice of Proposed Contract Action/Notice of Intent to Sole Source Platform One Party Bus Bridge 2",
-      "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/cb3d70cb9e514d10b7e487b36f3430fe/view"
-    },
-    {
-      "deadline": "2026-11-29",
-      "agency": "DEPT OF DEFENSE",
-      "description": "POWER SUPPLY",
-      "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/fd86bd3ba25d4a6a8879752ecd2e2d00/view"
-    },
-    {
       "deadline": "2026-11-30",
       "agency": "DEPT OF DEFENSE",
       "description": "**Amendment 0002** RFI / SOURCES SOUGHT SYNOPSIS - EXPERIMENTAL FACILITIES TECHNICIAN SUPPORT SERVICES",
@@ -3500,12 +3352,33 @@
       "description": "66--TRANSDUCER,MOTIONAL",
       "ticker": null,
       "notice_url": "https://sam.gov/workspace/contract/opp/bf2622928d8b4719adfb1e2b97c801a3/view"
+    },
+    {
+      "deadline": "2026-11-30",
+      "agency": "DEPT OF DEFENSE",
+      "description": "66--VOLTMETER",
+      "ticker": null,
+      "notice_url": "https://sam.gov/workspace/contract/opp/f99cf8a3df094cadbca21f278c480384/view"
+    },
+    {
+      "deadline": "2026-11-30",
+      "agency": "VETERANS AFFAIRS, DEPARTMENT OF",
+      "description": "6810--501 - Dry Ice Base +4",
+      "ticker": null,
+      "notice_url": "https://sam.gov/workspace/contract/opp/fc398251bb3e48fab112f76a65e734a6/view"
+    },
+    {
+      "deadline": "2026-11-30",
+      "agency": "DEPT OF DEFENSE",
+      "description": "83--CLOTH,FIBERGLASS",
+      "ticker": null,
+      "notice_url": "https://sam.gov/workspace/contract/opp/eb47cfe906354f7ca7321a7bef96f3b3/view"
     }
   ],
   "dod": {
     "latest": "2026-11-27",
-    "fetched": "2026-11-29T23:16:51Z",
+    "fetched": "2026-11-30T12:19:22Z",
     "status": "ok",
-    "rows": 80
+    "rows": 73
   }
 }

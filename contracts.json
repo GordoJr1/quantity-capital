@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T17:14:48Z",
+  "generated": "2026-12-02T23:17:28Z",
   "source": "USAspending API v2 spending_by_award",
   "date_type": "date_signed",
   "award_types": [
@@ -23,6 +23,42 @@
     "unlinked": 128
   },
   "awards": [
+    {
+      "date": "2026-12-02",
+      "agency": "DOD",
+      "branch": "Navy",
+      "recipient": "Lockheed Martin Corp.",
+      "ticker": "LMT",
+      "amount": 827230519.0,
+      "ceiling": true,
+      "obligated": 0.0,
+      "mod": false,
+      "fms": true,
+      "contract": "N6833527D1011",
+      "cap_pct": 0.598,
+      "cap_asof": "2026-12-01",
+      "url": "https://www.war.gov/News/Contracts/Contract/Article/4662936/contracts-for-dec-2-2026/",
+      "description": "is awarded an $827,230,519 indefinite-delivery/indefinite-quantity, firm-fixed-price, and cost-plus-fixed-fee contract (N6833527D1011) for 200 full-rate-produc\u2026",
+      "source": "dod_announcement"
+    },
+    {
+      "date": "2026-12-02",
+      "agency": "DOD",
+      "branch": "Air Force",
+      "recipient": "Booz Allen",
+      "ticker": "BAH",
+      "amount": 9412582.0,
+      "ceiling": false,
+      "obligated": 2624675.0,
+      "mod": true,
+      "fms": false,
+      "contract": "FA7014-25-F-0019",
+      "cap_pct": 0.091,
+      "cap_asof": "2026-12-01",
+      "url": "https://www.war.gov/News/Contracts/Contract/Article/4662936/contracts-for-dec-2-2026/",
+      "description": "has been awarded a $9,412,582 firm-fixed-price modification (P00012) to previously awarded FA7014-25-F-0019 for A5 War Exercises analysis research and support.\u2026",
+      "source": "dod_announcement"
+    },
     {
       "date": "2026-12-01",
       "agency": "DOD",
@@ -3635,9 +3671,9 @@
     }
   ],
   "dod": {
-    "latest": "2026-12-01",
-    "fetched": "2026-12-02T17:14:48Z",
+    "latest": "2026-12-02",
+    "fetched": "2026-12-02T23:17:28Z",
     "status": "ok",
-    "rows": 83
+    "rows": 85
   }
 }

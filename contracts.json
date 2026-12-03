@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T17:12:57Z",
+  "generated": "2026-12-03T23:17:28Z",
   "source": "USAspending API v2 spending_by_award",
   "date_type": "date_signed",
   "award_types": [
@@ -23,6 +23,78 @@
     "unlinked": 134
   },
   "awards": [
+    {
+      "date": "2026-12-03",
+      "agency": "DOD",
+      "branch": "Navy",
+      "recipient": "Lockheed Martin Corp.",
+      "ticker": "LMT",
+      "amount": 31077299.0,
+      "ceiling": true,
+      "obligated": 1999579.0,
+      "mod": false,
+      "fms": false,
+      "contract": "N0013527F6242",
+      "cap_pct": 0.022,
+      "cap_asof": "2026-12-02",
+      "url": "https://www.war.gov/News/Contracts/Contract/Article/4668394/contracts-for-dec-3-2026/",
+      "description": "is awarded a $31,077,299 cost-plus-incentive-fee delivery order (N0013527F6242) under a previously awarded indefinite-delivery/indefinite-quantity contract (N0\u2026",
+      "source": "dod_announcement"
+    },
+    {
+      "date": "2026-12-03",
+      "agency": "DOD",
+      "branch": "Navy",
+      "recipient": "Amentum Services Inc.",
+      "ticker": "AMTM",
+      "amount": 26392466.0,
+      "ceiling": false,
+      "obligated": 6600000.0,
+      "mod": true,
+      "fms": false,
+      "contract": "N6274225C3570",
+      "cap_pct": 0.443,
+      "cap_asof": "2026-12-02",
+      "url": "https://www.war.gov/News/Contracts/Contract/Article/4668394/contracts-for-dec-3-2026/",
+      "description": "is awarded a $26,392,466 cost-plus-incentive-fee contract modification to a previously awarded contract (N6274225C3570) for Option Period Two. This award bring\u2026",
+      "source": "dod_announcement"
+    },
+    {
+      "date": "2026-12-03",
+      "agency": "DOD",
+      "branch": "DLA",
+      "recipient": "Honeywell International Inc.",
+      "ticker": "HON",
+      "amount": 12690000.0,
+      "ceiling": false,
+      "obligated": null,
+      "mod": false,
+      "fms": false,
+      "contract": "SPRPA1-27-F-E80B",
+      "cap_pct": 0.017,
+      "cap_asof": "2026-12-02",
+      "url": "https://www.war.gov/News/Contracts/Contract/Article/4668394/contracts-for-dec-3-2026/",
+      "description": "has been awarded a maximum $12,690,000 firm-fixed-price delivery order (SPRPA1-27-F-E80B) issued against a five-year basic ordering agreement (SPE4A1-22-G-0015\u2026",
+      "source": "dod_announcement"
+    },
+    {
+      "date": "2026-12-03",
+      "agency": "DOD",
+      "branch": "Navy",
+      "recipient": "Lockheed Martin Corp.",
+      "ticker": "LMT",
+      "amount": 10498226.0,
+      "ceiling": false,
+      "obligated": 2041799.0,
+      "mod": true,
+      "fms": false,
+      "contract": "N0001920C0032",
+      "cap_pct": 0.007,
+      "cap_asof": "2026-12-02",
+      "url": "https://www.war.gov/News/Contracts/Contract/Article/4668394/contracts-for-dec-3-2026/",
+      "description": "is awarded a $10,498,226 cost-plus-incentive-fee modification (P00074) to a previously awarded contract (N0001920C0032) for Increment II of the Illustrated Par\u2026",
+      "source": "dod_announcement"
+    },
     {
       "date": "2026-12-02",
       "agency": "DOD",
@@ -3280,6 +3352,13 @@
     {
       "deadline": "2026-12-03",
       "agency": "DEPT OF DEFENSE",
+      "description": "CURTAIN CLEANING AND INSTALLATION",
+      "ticker": null,
+      "notice_url": "https://sam.gov/workspace/contract/opp/ee8169058f27428ab8f82cd9d71fbfde/view"
+    },
+    {
+      "deadline": "2026-12-03",
+      "agency": "DEPT OF DEFENSE",
       "description": "Consolidated Laundry and Linen Services",
       "ticker": null,
       "notice_url": "https://sam.gov/workspace/contract/opp/2d78019783504c26a4fe8caeb4639663/view"
@@ -3647,19 +3726,12 @@
       "description": "Sonic Boom Launch Noise Analysis RFI _NAICS 541330, 541715",
       "ticker": null,
       "notice_url": "https://sam.gov/workspace/contract/opp/d580942e2a9b4c9baef764e3964a7029/view"
-    },
-    {
-      "deadline": "2026-12-03",
-      "agency": "DEPT OF DEFENSE",
-      "description": "Sources Sought for F15E Grip Assembly Left Hand Controller and F15E Grip Assembly Right Hand Controller",
-      "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/fe1f4a539d51450891e30cbfef121999/view"
     }
   ],
   "dod": {
-    "latest": "2026-12-02",
-    "fetched": "2026-12-03T17:12:56Z",
+    "latest": "2026-12-03",
+    "fetched": "2026-12-03T23:17:28Z",
     "status": "ok",
-    "rows": 83
+    "rows": 87
   }
 }

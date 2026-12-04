@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T17:13:07Z",
+  "generated": "2026-12-04T23:17:39Z",
   "source": "USAspending API v2 spending_by_award",
   "date_type": "date_signed",
   "award_types": [
@@ -23,6 +23,24 @@
     "unlinked": 136
   },
   "awards": [
+    {
+      "date": "2026-12-04",
+      "agency": "DOD",
+      "branch": "MDA",
+      "recipient": "L3 Harris, Aerojet Rocketdyne, Coleman Aerospace Inc.",
+      "ticker": "LHX",
+      "amount": 11387198.0,
+      "ceiling": false,
+      "obligated": null,
+      "mod": true,
+      "fms": false,
+      "contract": "HQ1047-14-C-0001",
+      "cap_pct": 0.023,
+      "cap_asof": "2026-12-03",
+      "url": "https://www.war.gov/News/Contracts/Contract/Article/4669283/contracts-for-dec-4-2026/",
+      "description": "is being awarded an $11,387,198 modification (P00273) to exercise an option to a previously awarded contract (HQ1047-14-C-0001) to increase calendar year 2027\u2026",
+      "source": "dod_announcement"
+    },
     {
       "date": "2026-12-03",
       "agency": "DOD",
@@ -3483,6 +3501,13 @@
     {
       "deadline": "2026-12-04",
       "agency": "DEPT OF DEFENSE",
+      "description": "Design-Build-to-Budget \u2013 Fort McCoy Indoor Multipurpose Athletic Facility - Army Combat Fitness Testing",
+      "ticker": null,
+      "notice_url": "https://sam.gov/workspace/contract/opp/ea4fadfa5897491c9f4851c2b5f8e6fd/view"
+    },
+    {
+      "deadline": "2026-12-04",
+      "agency": "DEPT OF DEFENSE",
       "description": "Display Panel_End_Item_KC-46_NSN_6220016532380KT_PN_12303236-2",
       "ticker": null,
       "notice_url": "https://sam.gov/workspace/contract/opp/adf4a2ac99d54884bfd5b1c97a6440cb/view"
@@ -3682,19 +3707,12 @@
       "description": "Irradiator maintenance requirement",
       "ticker": null,
       "notice_url": "https://sam.gov/workspace/contract/opp/c7fb6053b01047d2a76d0e4273f83488/view"
-    },
-    {
-      "deadline": "2026-12-04",
-      "agency": "VETERANS AFFAIRS, DEPARTMENT OF",
-      "description": "Jonathan Wainwright VA Medical Center Walla Walla Washington Laundry/Linen Services",
-      "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/ee4ab1345dbf412b940a3f95b66e4313/view"
     }
   ],
   "dod": {
-    "latest": "2026-12-03",
-    "fetched": "2026-12-04T17:13:07Z",
+    "latest": "2026-12-04",
+    "fetched": "2026-12-04T23:17:39Z",
     "status": "ok",
-    "rows": 84
+    "rows": 85
   }
 }

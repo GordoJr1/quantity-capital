@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T23:17:28Z",
+  "generated": "2026-12-04T12:17:43Z",
   "source": "USAspending API v2 spending_by_award",
   "date_type": "date_signed",
   "award_types": [
@@ -13,14 +13,14 @@
     "unlinked": 10000000
   },
   "window": {
-    "start": "2026-11-20",
-    "end": "2026-12-03"
+    "start": "2026-11-21",
+    "end": "2026-12-04"
   },
   "trailing_days": 365,
   "counts": {
-    "kept": 210,
-    "matched": 76,
-    "unlinked": 134
+    "kept": 213,
+    "matched": 77,
+    "unlinked": 136
   },
   "awards": [
     {
@@ -388,6 +388,17 @@
       "description": "COMMODITIES FOR USG FOOD DONATIONS: 2000011628/4100035392/CHICKEN BREAST BNLS IQF PKG-10/3 LB",
       "naics": "311615",
       "award_id": "123J1427C0273",
+      "source": "usaspending"
+    },
+    {
+      "date": "2026-11-30",
+      "agency": "State",
+      "recipient": "METLIFE LIFE INSURANCE COMPANY",
+      "ticker": "MET",
+      "amount": 2123148.94,
+      "description": "TASK ORDER FOR HEALTH AND LIFE INSURANCE FOR SIX MONTHS",
+      "naics": "524114",
+      "award_id": "19EG3027F0101",
       "source": "usaspending"
     },
     {
@@ -1787,60 +1798,6 @@
       "source": "usaspending"
     },
     {
-      "date": "2026-11-03",
-      "agency": "DOD",
-      "branch": "Air Force",
-      "recipient": "Lockheed Martin Corp.",
-      "ticker": "LMT",
-      "amount": 80000000.0,
-      "ceiling": false,
-      "obligated": 500000.0,
-      "mod": false,
-      "fms": false,
-      "contract": "FA2217-27-F-B001",
-      "cap_pct": 0.057,
-      "cap_asof": "2026-12-02",
-      "url": "https://www.war.gov/News/Contracts/Contract/Article/4640667/contracts-for-nov-3-2026/",
-      "description": "has been awarded a maximum $80,000,000 time-and-materials task order under the General Services Administration Alliant 2 governmentwide acquisition contract fo\u2026",
-      "source": "dod_announcement"
-    },
-    {
-      "date": "2026-11-03",
-      "agency": "DOD",
-      "branch": "DLA",
-      "recipient": "Northrop Grumman Systems Corp.",
-      "ticker": "NOC",
-      "amount": 25406155.0,
-      "ceiling": false,
-      "obligated": null,
-      "mod": false,
-      "fms": false,
-      "contract": "SPE4AX-27-F-0542",
-      "cap_pct": 0.032,
-      "cap_asof": "2026-12-02",
-      "url": "https://www.war.gov/News/Contracts/Contract/Article/4640667/contracts-for-nov-3-2026/",
-      "description": "has been awarded a maximum $25,406,155 firm-fixed-price, definite-quantity delivery order (SPE4AX-27-F-0542) against a five-year basic ordering agreement (SPE4\u2026",
-      "source": "dod_announcement"
-    },
-    {
-      "date": "2026-11-03",
-      "agency": "DOD",
-      "branch": "Air Force",
-      "recipient": "The Boeing Co.",
-      "ticker": "BA",
-      "amount": 16910812.0,
-      "ceiling": false,
-      "obligated": 16910812.0,
-      "mod": true,
-      "fms": true,
-      "contract": "FA2363-25-C-B002",
-      "cap_pct": 0.012,
-      "cap_asof": "2026-12-02",
-      "url": "https://www.war.gov/News/Contracts/Contract/Article/4640667/contracts-for-nov-3-2026/",
-      "description": "has been awarded a $16,910,812 modification (P00009) to previously awarded contract FA2363-25-C-B002 for Japan E-767 Airborne Warning and Control System post-d\u2026",
-      "source": "dod_announcement"
-    },
-    {
       "date": "2026-11-02",
       "agency": "Social Security Administration",
       "recipient": "ACCENTURE FEDERAL SERVICES LLC",
@@ -2568,6 +2525,12 @@
       "trailing_total": 2168917.91
     },
     {
+      "ticker": "MET",
+      "name": "MetLife, Inc.",
+      "awards": 1,
+      "trailing_total": 2123148.94
+    },
+    {
       "ticker": "CEG",
       "name": "Constellation Energy Corporation",
       "awards": 1,
@@ -2618,6 +2581,20 @@
       "recipient": "AKIMA INFRASTRUCTURE PROTECTION LLC",
       "amount": 20404600.0,
       "description": "THIS CONTRACT PROVIDES DETENTION AND TRANSPORTATION SUPPORT SERVICES AT THE PORT ISABEL DETENTION CENTER."
+    },
+    {
+      "date": "2026-12-01",
+      "agency": "Treasury",
+      "recipient": "WIELAND ROLLED PRODUCTS NORTH AMERICA, LLC",
+      "amount": 16434949.94,
+      "description": "BASE METAL STRIP AND FREIGHT MINT MAC BASE METAL STRIP"
+    },
+    {
+      "date": "2026-12-01",
+      "agency": "Treasury",
+      "recipient": "PMX INDUSTRIES, INC.",
+      "amount": 16145855.56,
+      "description": "BASE METAL COIL AND FREIGHT MINT MAC BASE METAL STRIP"
     },
     {
       "date": "2026-12-01",
@@ -3150,588 +3127,574 @@
       "recipient": "POINTER CONSTRUCTION GROUP LLC",
       "amount": 17278188.0,
       "description": "CREATE REDUNDANCY CHILLER PLAN AT BUILDING 44."
-    },
-    {
-      "date": "2026-10-21",
-      "agency": "Veterans Affairs",
-      "recipient": "KMK CONSTRUCTION, INC",
-      "amount": 10340307.1,
-      "description": "631-18-002 UPGRADE ELECTRICAL PHASE 2 PART 3:"
-    },
-    {
-      "date": "2026-10-20",
-      "agency": "Veterans Affairs",
-      "recipient": "WELCH ALLYN, INC.",
-      "amount": 30065118.62,
-      "description": "EXPRESS REPORT: NX ORDERS PLACED FOR THE MONTH OF SEPTEMBER 2026"
     }
   ],
   "upcoming": [
     {
-      "deadline": "2026-12-03",
+      "deadline": "2026-12-04",
       "agency": "DEPT OF DEFENSE",
-      "description": "10--CARTRIDGE,ELECTRICA",
+      "description": "10th MTN Brief Training",
       "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/f3ccb467baa84a0e9a4d8c9c17aff795/view"
+      "notice_url": "https://sam.gov/workspace/contract/opp/ef1c34bdf18c4247a0c5cbe95ed5cc45/view"
     },
     {
-      "deadline": "2026-12-03",
+      "deadline": "2026-12-04",
       "agency": "DEPT OF DEFENSE",
-      "description": "17--HOIST CYLINDER ASSY",
+      "description": "15--BUSHING ASSY,SUPPOR",
       "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/2016c33ea56b45118ea1ea5d0a2309df/view"
+      "notice_url": "https://sam.gov/workspace/contract/opp/fb06821140c74c09b4a4133a4cbddb6f/view"
     },
     {
-      "deadline": "2026-12-03",
+      "deadline": "2026-12-04",
       "agency": "DEPT OF DEFENSE",
-      "description": "17--HOIST CYLINDER ASSY",
+      "description": "15--PANEL,STRUCTURAL,AI",
       "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/984003998d494e55bd1f3ce9a22e1dc9/view"
+      "notice_url": "https://sam.gov/workspace/contract/opp/a741811111714b5dbb472169968e9225/view"
     },
     {
-      "deadline": "2026-12-03",
+      "deadline": "2026-12-04",
       "agency": "DEPT OF DEFENSE",
-      "description": "29--OIL PUMP ASSEMBLY,ENGI",
+      "description": "15--PANEL,STRUCTURAL,AI",
       "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/fa3d367bd0e24bd28b455897e5bfba64/view"
+      "notice_url": "https://sam.gov/workspace/contract/opp/d2230d35c5aa45ccb9bad5bd2686dc40/view"
     },
     {
-      "deadline": "2026-12-03",
+      "deadline": "2026-12-04",
       "agency": "DEPT OF DEFENSE",
-      "description": "29--TANK,FUEL,ENGINE",
+      "description": "16--HEAT EXCHANGER,AIR",
       "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/f8bdac3a0d6244f3ad4b4e3767919064/view"
+      "notice_url": "https://sam.gov/workspace/contract/opp/da5a6b10ccb049dc97461666fad37c86/view"
     },
     {
-      "deadline": "2026-12-03",
+      "deadline": "2026-12-04",
       "agency": "DEPT OF DEFENSE",
-      "description": "44--DEHYDRATOR UNIT,NONREA",
+      "description": "16--MANUAL CONTROL,HAND",
       "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/f3325ed330ae4d82ac17d8606173c203/view"
+      "notice_url": "https://sam.gov/workspace/contract/opp/fb045af0e87a48968eefc5ed7bc981d0/view"
     },
     {
-      "deadline": "2026-12-03",
+      "deadline": "2026-12-04",
       "agency": "DEPT OF DEFENSE",
-      "description": "45--COMPACTOR,REFUSE",
+      "description": "16--VANEXIAL FAN,AIRCRA, IN REPAIR/MODIFICATION OF",
       "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/f40a8822e1264724b95a9e343bb7fdd2/view"
+      "notice_url": "https://sam.gov/workspace/contract/opp/bd5ece0d7db84ba7be57d6aed8304878/view"
     },
     {
-      "deadline": "2026-12-03",
+      "deadline": "2026-12-04",
       "agency": "DEPT OF DEFENSE",
-      "description": "48--GUIDE,VALVE STEM",
+      "description": "17- Exit Unit Drum",
       "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/2643aef5c25e44d79ea9ef481e434031/view"
+      "notice_url": "https://sam.gov/workspace/contract/opp/d321ef34ed1647b2bde07b1d714db846/view"
     },
     {
-      "deadline": "2026-12-03",
+      "deadline": "2026-12-04",
       "agency": "DEPT OF DEFENSE",
-      "description": "48--GUIDE,VALVE STEM",
+      "description": "28th OD Electronics and IED Neutralization Course",
       "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/f3618f9f8a444f5c9791b8d18ed8c417/view"
+      "notice_url": "https://sam.gov/workspace/contract/opp/ea155a6aec704cbeaccf5d5697a6b5a3/view"
     },
     {
-      "deadline": "2026-12-03",
+      "deadline": "2026-12-04",
       "agency": "DEPT OF DEFENSE",
-      "description": "48--VALVE,SOLENOID",
+      "description": "31--BEARING,ROLLER,CYLINDR",
       "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/ffece73cb7ce4f1096a1461c59e20ef4/view"
+      "notice_url": "https://sam.gov/workspace/contract/opp/fa22acabb1bb401684e06125dfc825c4/view"
     },
     {
-      "deadline": "2026-12-03",
+      "deadline": "2026-12-04",
       "agency": "DEPT OF DEFENSE",
-      "description": "49--REPAIR KIT,ELECTRICAL",
+      "description": "42--EXTINGUISHER,FIRE",
       "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/fdf24e4339744c64af524ef3df63b08a/view"
+      "notice_url": "https://sam.gov/workspace/contract/opp/fdbdfab60b3a4bd585934f241b45ef52/view"
     },
     {
-      "deadline": "2026-12-03",
+      "deadline": "2026-12-04",
       "agency": "DEPT OF DEFENSE",
-      "description": "53--COVER,PROTECTIVE,DUST",
+      "description": "43--FILTER ELEMENT,FLUI",
       "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/fd2af47e3d19438d84813989c8ab2612/view"
+      "notice_url": "https://sam.gov/workspace/contract/opp/a87b2679a9aa4eb481ed3315c5c4a7d2/view"
     },
     {
-      "deadline": "2026-12-03",
+      "deadline": "2026-12-04",
+      "agency": "DEPT OF DEFENSE",
+      "description": "47--COUPLING,TUBE",
+      "ticker": null,
+      "notice_url": "https://sam.gov/workspace/contract/opp/a84872f33f3c4e7b80cf5cad286c6e72/view"
+    },
+    {
+      "deadline": "2026-12-04",
+      "agency": "DEPT OF DEFENSE",
+      "description": "47--HOSE ASSEMBLY,NONMETAL",
+      "ticker": null,
+      "notice_url": "https://sam.gov/workspace/contract/opp/fa3a89a25db14b86bf52b52b3e2922b9/view"
+    },
+    {
+      "deadline": "2026-12-04",
+      "agency": "DEPT OF DEFENSE",
+      "description": "48--DISK,VALVE, IN REPAIR/MODIFICATION OF",
+      "ticker": null,
+      "notice_url": "https://sam.gov/workspace/contract/opp/59cdaedbb4154ffc8df228e5961bb99b/view"
+    },
+    {
+      "deadline": "2026-12-04",
+      "agency": "DEPT OF DEFENSE",
+      "description": "48--VALVE,GLOBE",
+      "ticker": null,
+      "notice_url": "https://sam.gov/workspace/contract/opp/f42f5f1e3d2545bc93beea6aa0139e96/view"
+    },
+    {
+      "deadline": "2026-12-04",
+      "agency": "DEPT OF DEFENSE",
+      "description": "48--VALVE,VENT, IN REPAIR/MODIFICATION OF",
+      "ticker": null,
+      "notice_url": "https://sam.gov/workspace/contract/opp/005039bb921642fcbd2b1783082f8c5d/view"
+    },
+    {
+      "deadline": "2026-12-04",
+      "agency": "DEPT OF DEFENSE",
+      "description": "49--NRP,CHERRY PICKER A",
+      "ticker": null,
+      "notice_url": "https://sam.gov/workspace/contract/opp/b0e98a56711a46cea48c0b5a2377c0ad/view"
+    },
+    {
+      "deadline": "2026-12-04",
+      "agency": "DEPT OF DEFENSE",
+      "description": "4th Infantry Division Troop Schools - Fort Carson",
+      "ticker": null,
+      "notice_url": "https://sam.gov/workspace/contract/opp/e287375dd17d4606a579b148fd8be607/view"
+    },
+    {
+      "deadline": "2026-12-04",
+      "agency": "DEPT OF DEFENSE",
+      "description": "53--GASKET",
+      "ticker": null,
+      "notice_url": "https://sam.gov/workspace/contract/opp/d62f023d2c294b0797698aa78f2ec199/view"
+    },
+    {
+      "deadline": "2026-12-04",
       "agency": "DEPT OF DEFENSE",
       "description": "59--ANTENNA",
       "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/f2282d2506cd4da99ea343f0a675eb56/view"
+      "notice_url": "https://sam.gov/workspace/contract/opp/ff0c879d625b40e6bfdfec08f8407ee1/view"
     },
     {
-      "deadline": "2026-12-03",
+      "deadline": "2026-12-04",
       "agency": "DEPT OF DEFENSE",
-      "description": "5998 - Procurement of NIIN 01-677-9794, Qty 100 each, CIRCUIT CARD ASSEMB",
+      "description": "59--ANTENNA",
       "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/973a5e2ccb7a4b2a86948d0133139887/view"
+      "notice_url": "https://sam.gov/workspace/contract/opp/ff256dbca6ca480ab34b59532f173e56/view"
     },
     {
-      "deadline": "2026-12-03",
+      "deadline": "2026-12-04",
       "agency": "DEPT OF DEFENSE",
-      "description": "66--INERTIAL MEASURING",
+      "description": "59--CABLE ASSEMBLY,RADIO F",
       "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/39204aaabaa84cf896a3796fb88d2bb7/view"
+      "notice_url": "https://sam.gov/workspace/contract/opp/fd0445a16e7d47f58b740a3f24cc8d5e/view"
     },
     {
-      "deadline": "2026-12-03",
+      "deadline": "2026-12-04",
       "agency": "DEPT OF DEFENSE",
-      "description": "ABNSOD Airlift Support Services (SATOC)",
+      "description": "59--DISPLAY,OPTOELECTRO, IN REPAIR/MODIFICATION OF",
       "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/fd739db02b8a405f8b10aae03baa0d80/view"
+      "notice_url": "https://sam.gov/workspace/contract/opp/e55173e6172b4a1f85746f250962a44c/view"
     },
     {
-      "deadline": "2026-12-03",
+      "deadline": "2026-12-04",
       "agency": "DEPT OF DEFENSE",
-      "description": "ACTUATOR,ELECTRO-ME",
+      "description": "59--DISPLAY,OPTOELECTRO, IN REPAIR/MODIFICATION OF",
       "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/f1e6ea22efc34ca38350bf304468d4f5/view"
+      "notice_url": "https://sam.gov/workspace/contract/opp/ae38f08525834a49b3b1965c00b42288/view"
     },
     {
-      "deadline": "2026-12-03",
+      "deadline": "2026-12-04",
       "agency": "DEPT OF DEFENSE",
-      "description": "Advanced Processing and Algorithm Development (APAD)",
+      "description": "59--RELAY,ELECTROMAGNETIC",
       "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/fb39e7671f924290ac04ee388d0a919c/view"
+      "notice_url": "https://sam.gov/workspace/contract/opp/f8f418d25daf45b0b07e506887c9fcbe/view"
     },
     {
-      "deadline": "2026-12-03",
+      "deadline": "2026-12-04",
       "agency": "DEPT OF DEFENSE",
-      "description": "Aviation Support Equipment Load Testing",
+      "description": "61--GENERATOR,DC,BRUSHL, IN REPAIR/MODIFICATION OF",
       "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/ac83672bac824490b0bae4a8eeef8a3a/view"
+      "notice_url": "https://sam.gov/workspace/contract/opp/ffe0a2fc2af745debb796708fb6b49e7/view"
     },
     {
-      "deadline": "2026-12-03",
-      "agency": "DEPT OF DEFENSE",
-      "description": "Blanket Purchase Agreement (BPA) for CNC Machine Repair, Parts, Programming, and Training Services Blue Grass Army Depot (BGAD)",
-      "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/fc8bd423504b48699fa744a078065b46/view"
-    },
-    {
-      "deadline": "2026-12-03",
-      "agency": "DEPT OF DEFENSE",
-      "description": "CENTRAL CONTROLLER",
-      "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/b81315143a4143418e2aa3e2a27afd3f/view"
-    },
-    {
-      "deadline": "2026-12-03",
-      "agency": "HOMELAND SECURITY, DEPARTMENT OF",
-      "description": "CGC FLORENCE FINCH Barge Crane Services",
-      "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/dc98e11f4eda4c81a0324eb6e05e2476/view"
-    },
-    {
-      "deadline": "2026-12-03",
-      "agency": "HOMELAND SECURITY, DEPARTMENT OF",
-      "description": "CGC FLORENCE FINCH Crane Services",
-      "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/6d27cda2895a45969252aea7f2828005/view"
-    },
-    {
-      "deadline": "2026-12-03",
-      "agency": "DEPT OF DEFENSE",
-      "description": "CHASSIS",
-      "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/f2d5ae34e0444676933ee03022d90ad3/view"
-    },
-    {
-      "deadline": "2026-12-03",
-      "agency": "DEPT OF DEFENSE",
-      "description": "CIRCUIT BREAKER",
-      "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/de0f141e47d046bc98dd38e5b0db63e8/view"
-    },
-    {
-      "deadline": "2026-12-03",
-      "agency": "DEPT OF DEFENSE",
-      "description": "CTF | OSPREY | NRP, ROLLER SWAGING",
-      "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/a047caf8d54f406a9b4cfa367050adb9/view"
-    },
-    {
-      "deadline": "2026-12-03",
-      "agency": "DEPT OF DEFENSE",
-      "description": "CURTAIN CLEANING AND INSTALLATION",
-      "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/ee8169058f27428ab8f82cd9d71fbfde/view"
-    },
-    {
-      "deadline": "2026-12-03",
-      "agency": "DEPT OF DEFENSE",
-      "description": "Consolidated Laundry and Linen Services",
-      "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/2d78019783504c26a4fe8caeb4639663/view"
-    },
-    {
-      "deadline": "2026-12-03",
-      "agency": "DEPT OF DEFENSE",
-      "description": "Construction Services for Confined Aquatic Disposal Cell Construction and Maintenance Dredging of the Providence River Federal Navigation Project, Providence,\u2026",
-      "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/f0c0e79824604daf8c7b49c8cbc166bd/view"
-    },
-    {
-      "deadline": "2026-12-03",
-      "agency": "NATIONAL AERONAUTICS AND SPACE ADMINISTRATION",
-      "description": "Cryostar, 3 High Pressure Pumps for Liquid Oxygen System, RECIPROCATING PUMP A-MRP 40/55 OL1 T and 1 Triple Auto Control Panel for Liquid Oxygen Pumps",
-      "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/e64ef0ebd1724bbbb12463e8e87afd36/view"
-    },
-    {
-      "deadline": "2026-12-03",
-      "agency": "DEPT OF DEFENSE",
-      "description": "DESIGN-BID-BUILD (DBB) PHASE III GROUNDWATER TREATMENT PLANT CONSTRUCTION, NWIRP BETHPAGE, WANTAGH, NEW YORK",
-      "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/c04f731b376849f6962e6c2f52d8f1cd/view"
-    },
-    {
-      "deadline": "2026-12-03",
-      "agency": "DEPT OF DEFENSE",
-      "description": "Dehumidifier Large Buy, NSN 4440-01-509-2722",
-      "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/d3cbb9c998cf4559a06eb56672c4c8d3/view"
-    },
-    {
-      "deadline": "2026-12-03",
-      "agency": "DEPT OF DEFENSE",
-      "description": "Design-Bid-Build - Rough River Lake Axtel Wastewater Treatment Plant (WWTP)",
-      "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/d44626a04a534766a8b617b3161ded25/view"
-    },
-    {
-      "deadline": "2026-12-03",
-      "agency": "DEPT OF DEFENSE",
-      "description": "Dielectric Coated Optics",
-      "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/09d6c20d78a248f0ad9392b90e1a2330/view"
-    },
-    {
-      "deadline": "2026-12-03",
-      "agency": "DEPT OF DEFENSE",
-      "description": "EXTENDED TERM TIME CHARTER / CONSOLIDATED CARGO OPERATIONS (CONSOL) CAPABLE COMBINATION CONTAINER/BREAKBULK VESSEL",
-      "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/ec506b3785164e1c8da5db6c61f93dc4/view"
-    },
-    {
-      "deadline": "2026-12-03",
-      "agency": "DEPT OF DEFENSE",
-      "description": "Ejection Seat Cable Assembly",
-      "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/e4c28ccef7824a8e993c090dbd951ef9/view"
-    },
-    {
-      "deadline": "2026-12-03",
-      "agency": "DEPT OF DEFENSE",
-      "description": "Embedded Global Positioning System (GPS) Inertial Navigation System-Modernization (EGI-M) Navigation System with M-Code Capability",
-      "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/ea65da030f5d4b879f6601ebeb1a6d80/view"
-    },
-    {
-      "deadline": "2026-12-03",
-      "agency": "DEPT OF DEFENSE",
-      "description": "Embedded Global Positioning System (GPS) Inertial Navigation System-Modernization (EGI-M) Navigation System with M-Code Capability",
-      "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/8f7f5747dc19441ea7c0da8ada50bd26/view"
-    },
-    {
-      "deadline": "2026-12-03",
-      "agency": "ENVIRONMENTAL PROTECTION AGENCY",
-      "description": "F--Emergency and Rapid Response Services VI (ERRS)",
-      "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/1ad81878a6fa4063babc11b56120f098/view"
-    },
-    {
-      "deadline": "2026-12-03",
-      "agency": "DEPT OF DEFENSE",
-      "description": "FAN,VANEAXIAL",
-      "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/16c639e066d9422d824a5eeb69f9d35b/view"
-    },
-    {
-      "deadline": "2026-12-03",
-      "agency": "JUSTICE, DEPARTMENT OF",
-      "description": "FCI Otisville 2nd qtr Kosher requirement",
-      "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/f561864283394b0da293c54a491ae18f/view"
-    },
-    {
-      "deadline": "2026-12-03",
-      "agency": "JUSTICE, DEPARTMENT OF",
-      "description": "FCI THOMSON - Q2 FY27 Religious Meals",
-      "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/e6f5601d0898458996bbf82f0d72c783/view"
-    },
-    {
-      "deadline": "2026-12-03",
+      "deadline": "2026-12-04",
       "agency": "VETERANS AFFAIRS, DEPARTMENT OF",
-      "description": "H266--Sources Sought - Equipment Testing and Program Monitoring Services of Radiology and Quality Programs - VA Black Hills Health Care System",
+      "description": "6505--VA Loma Linda FDG",
       "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/d71be9354dc54d59a85ffe60d07b1008/view"
+      "notice_url": "https://sam.gov/workspace/contract/opp/a903589c15454f7e8f92e3d1738d699f/view"
     },
     {
-      "deadline": "2026-12-03",
+      "deadline": "2026-12-04",
       "agency": "DEPT OF DEFENSE",
-      "description": "HOSE, NONMETALLIC",
+      "description": "83--ARMY, BUCKLE, CLIPS, E",
       "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/3417e840fb98493f97158bb281689a87/view"
+      "notice_url": "https://sam.gov/workspace/contract/opp/f948cd88c3ff4096bdf408c88a311bde/view"
     },
     {
-      "deadline": "2026-12-03",
+      "deadline": "2026-12-04",
+      "agency": "ENERGY, DEPARTMENT OF",
+      "description": "A-E Cost Estimation Services",
+      "ticker": null,
+      "notice_url": "https://sam.gov/workspace/contract/opp/6c474305bc924f1d8590c863af5d4ddf/view"
+    },
+    {
+      "deadline": "2026-12-04",
       "agency": "DEPT OF DEFENSE",
-      "description": "Herbicide Application across Rathbun Lake Project, W912DQ27QA023",
+      "description": "AMFF LINE1 CRANE 2 REPLACEMENT",
       "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/feda28801ead402aae3280420e7afa70/view"
+      "notice_url": "https://sam.gov/workspace/contract/opp/ef93cb126800433a84a35bbe03fdb0b0/view"
     },
     {
-      "deadline": "2026-12-03",
+      "deadline": "2026-12-04",
       "agency": "DEPT OF DEFENSE",
-      "description": "High Lift Assembly",
+      "description": "Alarm Control_End_Item_B-2_NSN_6340017084202FW_PN_8-490-12",
       "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/a72753d64ee04875ad6b5f4f32f1e5b4/view"
+      "notice_url": "https://sam.gov/workspace/contract/opp/e4ea6760495f40478a055ee024df1f17/view"
     },
     {
-      "deadline": "2026-12-03",
+      "deadline": "2026-12-04",
+      "agency": "HOMELAND SECURITY, DEPARTMENT OF",
+      "description": "Asset 22355 Engine Repair",
+      "ticker": null,
+      "notice_url": "https://sam.gov/workspace/contract/opp/83a6c21f581247208d87574150e0ff9a/view"
+    },
+    {
+      "deadline": "2026-12-04",
       "agency": "DEPT OF DEFENSE",
-      "description": "Injectable Influenza Vaccine 2027",
+      "description": "BALLAST LEAD",
       "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/e897cad696e34fd09e101c0b73fc5e98/view"
+      "notice_url": "https://sam.gov/workspace/contract/opp/fd16b1ebb10b436eb36d1ec5563eceea/view"
     },
     {
-      "deadline": "2026-12-03",
-      "agency": "STATE, DEPARTMENT OF",
-      "description": "Interactive Whiteboards with Projectors, and Audio Recording Devices",
+      "deadline": "2026-12-04",
+      "agency": "DEPT OF DEFENSE",
+      "description": "BCO Texas Local Exchange Services",
       "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/42c795adab704f238cadd60fdf845807/view"
+      "notice_url": "https://sam.gov/workspace/contract/opp/f21cf7821335492d955c5b143842d55f/view"
     },
     {
-      "deadline": "2026-12-03",
+      "deadline": "2026-12-04",
+      "agency": "DEPT OF DEFENSE",
+      "description": "BIG BLUE MACHALTS",
+      "ticker": null,
+      "notice_url": "https://sam.gov/workspace/contract/opp/ee64e864a6be4c43b050c54194699c5e/view"
+    },
+    {
+      "deadline": "2026-12-04",
+      "agency": "DEPT OF DEFENSE",
+      "description": "BOLT,THRUST NEUTRAL",
+      "ticker": null,
+      "notice_url": "https://sam.gov/workspace/contract/opp/a7ec69cbf2af4915906659f9a2dc9d3e/view"
+    },
+    {
+      "deadline": "2026-12-04",
+      "agency": "HOMELAND SECURITY, DEPARTMENT OF",
+      "description": "CGC WYACONDAY DRYDOCK REPAIRS",
+      "ticker": null,
+      "notice_url": "https://sam.gov/workspace/contract/opp/f1b99c9123214fe88c44359d75cab11b/view"
+    },
+    {
+      "deadline": "2026-12-04",
+      "agency": "DEPT OF DEFENSE",
+      "description": "CIRCUIT CARD ASSEMB",
+      "ticker": null,
+      "notice_url": "https://sam.gov/workspace/contract/opp/cbb2bc503b95456f812c5be69686e9d2/view"
+    },
+    {
+      "deadline": "2026-12-04",
+      "agency": "DEPT OF DEFENSE",
+      "description": "CIRCUIT CARD ASSEMB",
+      "ticker": null,
+      "notice_url": "https://sam.gov/workspace/contract/opp/dd438599594b4026906d93b5d2e64103/view"
+    },
+    {
+      "deadline": "2026-12-04",
+      "agency": "DEPT OF DEFENSE",
+      "description": "CONNECTION,FLEXIBLE",
+      "ticker": null,
+      "notice_url": "https://sam.gov/workspace/contract/opp/415c6936e700460c95da06266e59faa2/view"
+    },
+    {
+      "deadline": "2026-12-04",
+      "agency": "DEPT OF DEFENSE",
+      "description": "CONNECTOR,PENETRATI",
+      "ticker": null,
+      "notice_url": "https://sam.gov/workspace/contract/opp/f2e961f5ec344a889a6ab9c90f37b910/view"
+    },
+    {
+      "deadline": "2026-12-04",
+      "agency": "DEPT OF DEFENSE",
+      "description": "COUPLING,FLEXIBLE",
+      "ticker": null,
+      "notice_url": "https://sam.gov/workspace/contract/opp/c0980f7037a445d58dadc569587d9858/view"
+    },
+    {
+      "deadline": "2026-12-04",
       "agency": "VETERANS AFFAIRS, DEPARTMENT OF",
-      "description": "J030--Diesel Generator Service",
+      "description": "Cable TV KCVA",
       "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/9f24b029916c4666a79c3b431690e227/view"
+      "notice_url": "https://sam.gov/workspace/contract/opp/1d75e8fba9204fa48122abf1e3f78b34/view"
     },
     {
-      "deadline": "2026-12-03",
+      "deadline": "2026-12-04",
       "agency": "DEPT OF DEFENSE",
-      "description": "KOH CARTRIDGE",
+      "description": "Code 08 Financial Support Services",
       "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/d54fa39db0fc4637b5473e9ba0ae8370/view"
+      "notice_url": "https://sam.gov/workspace/contract/opp/dc097bca428a438ca20b5e5ac94a16b7/view"
     },
     {
-      "deadline": "2026-12-03",
+      "deadline": "2026-12-04",
+      "agency": "HEALTH AND HUMAN SERVICES, DEPARTMENT OF",
+      "description": "Combined Synopsis Solicitation (competitive)",
+      "ticker": null,
+      "notice_url": "https://sam.gov/workspace/contract/opp/fe4802e56705483087eb8f939c7ad1fa/view"
+    },
+    {
+      "deadline": "2026-12-04",
       "agency": "DEPT OF DEFENSE",
-      "description": "LOWER BRULE NORTH SHORELINE STABILIZATION AND ECOSYSTEM RESTORATION, ELEMENT 2",
+      "description": "Combined Synopsis/ Solicitation for Ellsworth AFB Grounds Maintenance -FA469027Q0004",
       "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/e66c197c692e4272a8d0c79701078e0d/view"
+      "notice_url": "https://sam.gov/workspace/contract/opp/cd354938fbd54331a3f22f288a840e16/view"
     },
     {
-      "deadline": "2026-12-03",
+      "deadline": "2026-12-04",
+      "agency": "INTERIOR, DEPARTMENT OF THE",
+      "description": "D--Rapid Deployment, Operations & Sustainment Support",
+      "ticker": null,
+      "notice_url": "https://sam.gov/workspace/contract/opp/a6ddec3385a54a7b8373f35f08d23f37/view"
+    },
+    {
+      "deadline": "2026-12-04",
+      "agency": "INTERIOR, DEPARTMENT OF THE",
+      "description": "D--Sources Sought Starlink Systems DOI USWFS",
+      "ticker": null,
+      "notice_url": "https://sam.gov/workspace/contract/opp/f45c7c1bc8ac46cbb94956cd84d023ce/view"
+    },
+    {
+      "deadline": "2026-12-04",
       "agency": "DEPT OF DEFENSE",
-      "description": "MAIN VALVE ASSEMBLY, PC 42",
+      "description": "Depot Intermediate Level and Non-Recurring Engineering (DINRE) FY30-34",
       "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/e02523bd160849e3816aab8e22385b34/view"
+      "notice_url": "https://sam.gov/workspace/contract/opp/fc0373bd53c64b9b8ba87f77fa6b42e5/view"
     },
     {
-      "deadline": "2026-12-03",
+      "deadline": "2026-12-04",
       "agency": "DEPT OF DEFENSE",
-      "description": "MOTOR ASSY",
+      "description": "Display Panel_End_Item_KC-46_NSN_6220016532380KT_PN_12303236-2",
       "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/9975ae74434c43bb9983407cb29fe126/view"
+      "notice_url": "https://sam.gov/workspace/contract/opp/adf4a2ac99d54884bfd5b1c97a6440cb/view"
     },
     {
-      "deadline": "2026-12-03",
+      "deadline": "2026-12-04",
+      "agency": "DEPT OF DEFENSE",
+      "description": "Display Panel_End_Item_KC-46_NSN_6220016533677KT_PN_12303246-1",
+      "ticker": null,
+      "notice_url": "https://sam.gov/workspace/contract/opp/6a8c13f7fe97477b848b5646fd6fb30a/view"
+    },
+    {
+      "deadline": "2026-12-04",
+      "agency": "DEPT OF DEFENSE",
+      "description": "Display Panel_End_Item_KC-46_NSN_6220016533701KT_PN_72303256-1",
+      "ticker": null,
+      "notice_url": "https://sam.gov/workspace/contract/opp/a7254113982c48569556e27d6698262b/view"
+    },
+    {
+      "deadline": "2026-12-04",
+      "agency": "DEPT OF DEFENSE",
+      "description": "Drayage Services for the Pacific East District, Japan Blanket Purchase Agreement",
+      "ticker": null,
+      "notice_url": "https://sam.gov/workspace/contract/opp/fe7f7de39bad4fb5b1e28eb261c69ddd/view"
+    },
+    {
+      "deadline": "2026-12-04",
+      "agency": "DEPT OF DEFENSE",
+      "description": "ES BLDG 1624 RM 203 VTC & A/V Upgrade - FY27 RFQ",
+      "ticker": null,
+      "notice_url": "https://sam.gov/workspace/contract/opp/ca4333fcb56a4405a351b07a2d753ecc/view"
+    },
+    {
+      "deadline": "2026-12-04",
+      "agency": "DEPT OF DEFENSE",
+      "description": "Electric Control Panel_End_Item_KC46_NSN_1680016547798KT_PN_62841",
+      "ticker": null,
+      "notice_url": "https://sam.gov/workspace/contract/opp/e3f4c481f61c49cea61fa3373e80eecd/view"
+    },
+    {
+      "deadline": "2026-12-04",
+      "agency": "DEPT OF DEFENSE",
+      "description": "Electrostatic Paint Guns and Carts IDIQ",
+      "ticker": null,
+      "notice_url": "https://sam.gov/workspace/contract/opp/f0d698a954a34e24b7a8b14112aba02d/view"
+    },
+    {
+      "deadline": "2026-12-04",
+      "agency": "DEPT OF DEFENSE",
+      "description": "Enterprise Workspace Management Support",
+      "ticker": null,
+      "notice_url": "https://sam.gov/workspace/contract/opp/11970aad794f4182913cf7dee0da7044/view"
+    },
+    {
+      "deadline": "2026-12-04",
+      "agency": "DEPT OF DEFENSE",
+      "description": "F-16 Power Supply",
+      "ticker": null,
+      "notice_url": "https://sam.gov/workspace/contract/opp/d6af898f26304dd58719a4045349415e/view"
+    },
+    {
+      "deadline": "2026-12-04",
+      "agency": "VETERANS AFFAIRS, DEPARTMENT OF",
+      "description": "F105--36C78627Q0036 | CND | 886 | Pest Control Services | FY27 | Fort Bliss National Cemetery | Base+4 years | POP: 01/01/2027 - 12/31/2027",
+      "ticker": null,
+      "notice_url": "https://sam.gov/workspace/contract/opp/f120419772944cfc80dbf2c860206cd8/view"
+    },
+    {
+      "deadline": "2026-12-04",
+      "agency": "JUSTICE, DEPARTMENT OF",
+      "description": "FCC TERRE HAUTE FY27 HALAL QTR 2",
+      "ticker": null,
+      "notice_url": "https://sam.gov/workspace/contract/opp/e9b6e6fd673b484495673c779d8d78e1/view"
+    },
+    {
+      "deadline": "2026-12-04",
+      "agency": "DEPT OF DEFENSE",
+      "description": "FY27 Life Tech BPA DNA Anal Consumables",
+      "ticker": null,
+      "notice_url": "https://sam.gov/workspace/contract/opp/e84db0a01d7e49abb9d20a1d7d0b6530/view"
+    },
+    {
+      "deadline": "2026-12-04",
+      "agency": "DEPT OF DEFENSE",
+      "description": "Facility 30011 - Facility Signage Update",
+      "ticker": null,
+      "notice_url": "https://sam.gov/workspace/contract/opp/882d7a7cf63340649e3b6d46a058d01b/view"
+    },
+    {
+      "deadline": "2026-12-04",
+      "agency": "DEPT OF DEFENSE",
+      "description": "Fall Protection Annual Inspection",
+      "ticker": null,
+      "notice_url": "https://sam.gov/workspace/contract/opp/ad3a3c21601a4b909054d3b02caf4e3c/view"
+    },
+    {
+      "deadline": "2026-12-04",
+      "agency": "AGRICULTURE, DEPARTMENT OF",
+      "description": "Frozen Beef Coarse Ground Products for Domestic Food Assistance Programs",
+      "ticker": null,
+      "notice_url": "https://sam.gov/workspace/contract/opp/f6630b3b05674dae94180e5d2b77e097/view"
+    },
+    {
+      "deadline": "2026-12-04",
       "agency": "STATE, DEPARTMENT OF",
-      "description": "MSG Cook Service, Riga, Latvia",
+      "description": "GUATEMALA Software Development Services for GIO Information Exchange Platform",
       "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/a38340b0b4294b96a3efba2157a52ef4/view"
+      "notice_url": "https://sam.gov/workspace/contract/opp/effcbae328144b9c8a5a29603cbfea2b/view"
     },
     {
-      "deadline": "2026-12-03",
-      "agency": "STATE, DEPARTMENT OF",
-      "description": "MSG Cook Service, Riga, Latvia",
+      "deadline": "2026-12-04",
+      "agency": "VETERANS AFFAIRS, DEPARTMENT OF",
+      "description": "Generator Load Bank Testing",
       "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/dbe204284bc949198fcaa81b87f20769/view"
+      "notice_url": "https://sam.gov/workspace/contract/opp/cf7c1c613d9a49ec843e88fa1fee5aa4/view"
     },
     {
-      "deadline": "2026-12-03",
+      "deadline": "2026-12-04",
+      "agency": "VETERANS AFFAIRS, DEPARTMENT OF",
+      "description": "H259--Essential Electrical System (EES) Switch Gear Testing",
+      "ticker": null,
+      "notice_url": "https://sam.gov/workspace/contract/opp/dcab1912ed254499ac116eb17d8b8ba0/view"
+    },
+    {
+      "deadline": "2026-12-04",
+      "agency": "VETERANS AFFAIRS, DEPARTMENT OF",
+      "description": "H263--ANTI-LIGATURE DOOR ALARM INSTALLATION SERVICES",
+      "ticker": null,
+      "notice_url": "https://sam.gov/workspace/contract/opp/22255258d29340fa820f475bac2e1935/view"
+    },
+    {
+      "deadline": "2026-12-04",
+      "agency": "ENERGY, DEPARTMENT OF",
+      "description": "HIP CAN Study",
+      "ticker": null,
+      "notice_url": "https://sam.gov/workspace/contract/opp/f55138ee2591423fb4d4048577dc6277/view"
+    },
+    {
+      "deadline": "2026-12-04",
+      "agency": "HEALTH AND HUMAN SERVICES, DEPARTMENT OF",
+      "description": "Hardware/Software Upgrades for Zeiss Confocal Microscopy Systems",
+      "ticker": null,
+      "notice_url": "https://sam.gov/workspace/contract/opp/d0ddd352361f428ba9a3c148bb58ca78/view"
+    },
+    {
+      "deadline": "2026-12-04",
       "agency": "DEPT OF DEFENSE",
-      "description": "NDSTC Craft Operations",
+      "description": "Hill Industry Day Opportunities",
       "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/dce555fed4774042adbc77112f2218ce/view"
+      "notice_url": "https://sam.gov/workspace/contract/opp/b824405054b34e00acd6a419553e2381/view"
     },
     {
-      "deadline": "2026-12-03",
+      "deadline": "2026-12-04",
       "agency": "DEPT OF DEFENSE",
-      "description": "NSN 5995-01-709-2135, CABLE ASSEMBLY,SPECIAL PURPOSE,ELECTRICA, WSDC: 56F, B-1B BOMBER.",
+      "description": "Hill Industry Day Opportunities",
       "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/d4dd233309814de0a35c416a06bfc0c4/view"
+      "notice_url": "https://sam.gov/workspace/contract/opp/dbae672c1921408db28a62377ce7003f/view"
     },
     {
-      "deadline": "2026-12-03",
+      "deadline": "2026-12-04",
       "agency": "DEPT OF DEFENSE",
-      "description": "New England CERFP EXEVAL Role Player - SCVS Reset - 23-27 May 2027",
+      "description": "INDICATOR,FAULT LOC",
       "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/e834fc929828447f9f4d014850ba7fb5/view"
+      "notice_url": "https://sam.gov/workspace/contract/opp/f26646b5fb7f43359cc80eb8a2ff3046/view"
     },
     {
-      "deadline": "2026-12-03",
+      "deadline": "2026-12-04",
       "agency": "DEPT OF DEFENSE",
-      "description": "Nitrile Examination Gloves Sources Sought",
+      "description": "INTERFACE UNIT,DATA",
       "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/d05118cec2d44aea8186e7f9053b99b2/view"
+      "notice_url": "https://sam.gov/workspace/contract/opp/d12586d4289e4c1b84b1caf8bf541ec7/view"
     },
     {
-      "deadline": "2026-12-03",
+      "deadline": "2026-12-04",
+      "agency": "ENERGY, DEPARTMENT OF",
+      "description": "IRA - Brand Name or Equal: HTK 25 GR/26 Automatic",
+      "ticker": null,
+      "notice_url": "https://sam.gov/workspace/contract/opp/ffb594d9a6a0494ab107527b712991c8/view"
+    },
+    {
+      "deadline": "2026-12-04",
+      "agency": "HOMELAND SECURITY, DEPARTMENT OF",
+      "description": "Integral Fuel Tank Repair for U.S. Coast Guard HC-144 Aircraft",
+      "ticker": null,
+      "notice_url": "https://sam.gov/workspace/contract/opp/f419d8d0cf434bbaad6b5357aa7c03b2/view"
+    },
+    {
+      "deadline": "2026-12-04",
+      "agency": "HEALTH AND HUMAN SERVICES, DEPARTMENT OF",
+      "description": "Intent to Sole Source - Acquisition of ELITE Service Contract for Two (2) Luminex instruments",
+      "ticker": null,
+      "notice_url": "https://sam.gov/workspace/contract/opp/ea8ac4a49a654b78bda84108ebee3f55/view"
+    },
+    {
+      "deadline": "2026-12-04",
       "agency": "DEPT OF DEFENSE",
-      "description": "Norfolk Harbor Inner Channel and Channel to Newport News Maintenance Dredging",
+      "description": "Irradiator maintenance requirement",
       "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/f198f788f44947ae8967a75bd8aa9792/view"
+      "notice_url": "https://sam.gov/workspace/contract/opp/c7fb6053b01047d2a76d0e4273f83488/view"
     },
     {
-      "deadline": "2026-12-03",
-      "agency": "NATIONAL AERONAUTICS AND SPACE ADMINISTRATION",
-      "description": "Notice of Intent to Sole Source OEM Landing Gear Tires",
+      "deadline": "2026-12-04",
+      "agency": "VETERANS AFFAIRS, DEPARTMENT OF",
+      "description": "Jonathan Wainwright VA Medical Center Walla Walla Washington Laundry/Linen Services",
       "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/f4df58b4d8174615abf5e9df9fd8f64b/view"
-    },
-    {
-      "deadline": "2026-12-03",
-      "agency": "DEPT OF DEFENSE",
-      "description": "OIL FILTER PORT",
-      "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/9d934c1f49314384a9f741a5acc691b0/view"
-    },
-    {
-      "deadline": "2026-12-03",
-      "agency": "DEPT OF DEFENSE",
-      "description": "PARTS KIT,BALL VALV",
-      "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/b7d935d821294f3bb840e240db6bf3c0/view"
-    },
-    {
-      "deadline": "2026-12-03",
-      "agency": "DEPT OF DEFENSE",
-      "description": "PUMP,SUBMERGED,AIR",
-      "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/cc3cb06e44ff4da69983067a5fa5dd73/view"
-    },
-    {
-      "deadline": "2026-12-03",
-      "agency": "STATE, DEPARTMENT OF",
-      "description": "Packing & Shipping Services for US Embassy Ljubljana, Slovenia",
-      "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/e2067512e14b4225825a28ea8dbe319f/view"
-    },
-    {
-      "deadline": "2026-12-03",
-      "agency": "INTERIOR, DEPARTMENT OF THE",
-      "description": "Portable Toilet Services - ZION National Park",
-      "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/d3c2c84d777d41a08dd3852261ffd75d/view"
-    },
-    {
-      "deadline": "2026-12-03",
-      "agency": "DEPT OF DEFENSE",
-      "description": "Pre-Solicitation Synopsis for Ready-Mix Concrete",
-      "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/afc504f2bcee46858eafe530092a41c4/view"
-    },
-    {
-      "deadline": "2026-12-03",
-      "agency": "DEPT OF DEFENSE",
-      "description": "Presolicitation Notice Janitorial Services - Southwestern Division MATOC",
-      "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/9611151c4b904d6ab23586f1786292b0/view"
-    },
-    {
-      "deadline": "2026-12-03",
-      "agency": "DEPT OF DEFENSE",
-      "description": "Preventative Maintenance and Repairs",
-      "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/c0b176e052b14e0cb22064765e9d8a66/view"
-    },
-    {
-      "deadline": "2026-12-03",
-      "agency": "INTERIOR, DEPARTMENT OF THE",
-      "description": "R--Isotope Analysis",
-      "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/ec8c5c153b2943e0a47afb31a41a6b72/view"
-    },
-    {
-      "deadline": "2026-12-03",
-      "agency": "INTERIOR, DEPARTMENT OF THE",
-      "description": "R--Professional Services for Construction Management Support",
-      "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/e9d8deb519fb4924a6eac4a3d032ad72/view"
-    },
-    {
-      "deadline": "2026-12-03",
-      "agency": "DEPT OF DEFENSE",
-      "description": "RADIAL SENSOR ASSY",
-      "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/ecfb4aaf447a47dcb9fb262d95f6320e/view"
-    },
-    {
-      "deadline": "2026-12-03",
-      "agency": "STATE, DEPARTMENT OF",
-      "description": "RFQ# 19PK3327Q7083 - Attorney Services for Title Search for Properties in Islamabad",
-      "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/d910dc3d2ada4769af2c36f0a3970f81/view"
-    },
-    {
-      "deadline": "2026-12-03",
-      "agency": "DEPT OF DEFENSE",
-      "description": "Remove and Install Dorm Furniture (Commodity)",
-      "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/fb81df082bda495da69a79cf4affce58/view"
-    },
-    {
-      "deadline": "2026-12-03",
-      "agency": "DEPT OF DEFENSE",
-      "description": "Request for Information (RFI) for Market Research: Regional Construction, Engineering and Infrastructure Support Across Central and South America",
-      "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/c386bc80dbf14cddbb544b0ee547a342/view"
-    },
-    {
-      "deadline": "2026-12-03",
-      "agency": "INTERIOR, DEPARTMENT OF THE",
-      "description": "S--Trash and Recycling Collection Services Lake Mead National Recreation Area",
-      "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/b2faf729117b4352875e13a6f283c6ef/view"
-    },
-    {
-      "deadline": "2026-12-03",
-      "agency": "INTERIOR, DEPARTMENT OF THE",
-      "description": "S--WHB ADOPTION OFFICE-BLACKWATER CLEANUP",
-      "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/d6e672dd07844531b5997ecca0d15a91/view"
-    },
-    {
-      "deadline": "2026-12-03",
-      "agency": "DEPT OF DEFENSE",
-      "description": "SCREW,CAP,SOCKET HE",
-      "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/fe73232250aa4ca49811d34dea5ea4df/view"
-    },
-    {
-      "deadline": "2026-12-03",
-      "agency": "DEPT OF DEFENSE",
-      "description": "SWITCH,ELECTRONIC",
-      "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/612eb3e6054b41379f684b0ff9d644a3/view"
-    },
-    {
-      "deadline": "2026-12-03",
-      "agency": "DEPT OF DEFENSE",
-      "description": "Sonic Boom Launch Noise Analysis RFI _NAICS 541330, 541715",
-      "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/d580942e2a9b4c9baef764e3964a7029/view"
+      "notice_url": "https://sam.gov/workspace/contract/opp/ee4ab1345dbf412b940a3f95b66e4313/view"
     }
   ],
   "dod": {
     "latest": "2026-12-03",
-    "fetched": "2026-12-03T23:17:28Z",
+    "fetched": "2026-12-04T12:17:43Z",
     "status": "ok",
-    "rows": 87
+    "rows": 84
   }
 }

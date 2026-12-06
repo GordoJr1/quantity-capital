@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T17:12:51Z",
+  "generated": "2026-12-06T23:17:35Z",
   "source": "USAspending API v2 spending_by_award",
   "date_type": "date_signed",
   "award_types": [
@@ -18,9 +18,9 @@
   },
   "trailing_days": 365,
   "counts": {
-    "kept": 213,
-    "matched": 77,
-    "unlinked": 136
+    "kept": 217,
+    "matched": 78,
+    "unlinked": 139
   },
   "awards": [
     {
@@ -148,6 +148,17 @@
       "url": "https://www.war.gov/News/Contracts/Contract/Article/4662936/contracts-for-dec-2-2026/",
       "description": "has been awarded a $9,412,582 firm-fixed-price modification (P00012) to previously awarded FA7014-25-F-0019 for A5 War Exercises analysis research and support.\u2026",
       "source": "dod_announcement"
+    },
+    {
+      "date": "2026-12-02",
+      "agency": "Treasury",
+      "recipient": "ACCENTURE FEDERAL SERVICES LLC",
+      "ticker": "ACN",
+      "amount": 2306184.53,
+      "description": "IT SUPPORT SERVICES FOR THE COMMITTEE ON FOREIGN INVESTMENT IN THE UNITED STATES (CFIUS) CASE MANAGEMENT SYSTEM (CMS) AND THE OUTBOUND INVESTMENT SECURITY PROG\u2026",
+      "naics": "541512",
+      "award_id": "2099AC27F00026",
+      "source": "usaspending"
     },
     {
       "date": "2026-12-01",
@@ -2346,8 +2357,8 @@
     {
       "ticker": "ACN",
       "name": "Accenture plc",
-      "awards": 5,
-      "trailing_total": 69648855.39
+      "awards": 6,
+      "trailing_total": 71955039.92
     },
     {
       "ticker": "IBM",
@@ -2495,6 +2506,27 @@
     }
   ],
   "unlinked": [
+    {
+      "date": "2026-12-03",
+      "agency": "General Services Administration",
+      "recipient": "CHRISTMAN COMPANY, THE",
+      "amount": 89806545.0,
+      "description": "CONSTRUCTION SERVICES FOR THE ARMED FORCES RETIREMENT HOME SHERIDAN HALL BUILDING RENOVATION LOCATED AT 3700 NORTH CAPITOL STREET NW, WASHINGTON, DISTRICT OF C\u2026"
+    },
+    {
+      "date": "2026-12-03",
+      "agency": "Health and Human Services",
+      "recipient": "DATA COMPUTER CORPORATION OF AMERICA",
+      "amount": 24212347.88,
+      "description": "THE PURPOSE OF THIS TASK ORDER IS TO OBTAIN MEDICARE PART D TRANSACTION FACILITATOR SERVICES. THE SERVICES PERFORMED UNDER THIS REQUIREMENT INCLUDE BUT ARE NOT\u2026"
+    },
+    {
+      "date": "2026-12-03",
+      "agency": "Transportation",
+      "recipient": "CENTRAL SOUTHERN CONSTRUCTION CORP.",
+      "amount": 10672688.18,
+      "description": "PROJECT MS NP NATR 3F26 THE PROJECT CONSISTS OF RESURFACING THE NATCHEZ TRACE PARKWAY, INCLUDING RAMPS, BRIDGES, INTERSECTIONS AND PARKING/PULL-OFF AREAS. THE\u2026"
+    },
     {
       "date": "2026-12-01",
       "agency": "Treasury",
@@ -3033,27 +3065,6 @@
       "recipient": "AXIOM SPACE INC",
       "amount": 12500000.0,
       "description": "EXPLORATION EXTRAVEHICULAR ACTIVITY SERVICES (XEVAS) DELIVERY ORDER 5 PROVIDES FOR PRODUCTION, TESTING, CERTIFICATION, DELIVERY, SUSTAINMENT, REPAIR, REFURBISH\u2026"
-    },
-    {
-      "date": "2026-10-21",
-      "agency": "Veterans Affairs",
-      "recipient": "VETERANS DEVELOPMENT CORPORATION, INC.",
-      "amount": 63117507.88,
-      "description": "BB - REPLACE DETERIORATED AHU 21, 22, 23 AND 24, PROJECT NUMBER 573-21-705."
-    },
-    {
-      "date": "2026-10-21",
-      "agency": "National Aeronautics and Space Administration",
-      "recipient": "HITT CONTRACTING, INC.",
-      "amount": 22900737.2,
-      "description": "THE RENOVATION OF THE EXISTING SOUTH WING OF B13 AT JOHNSON SPACE CENTER. THE EXISTING B13 SOUTH WING SUPPORTS NASA'S MISSION-CRITICAL TESTING OF AEROSPACE STR\u2026"
-    },
-    {
-      "date": "2026-10-21",
-      "agency": "Veterans Affairs",
-      "recipient": "POINTER CONSTRUCTION GROUP LLC",
-      "amount": 17278188.0,
-      "description": "CREATE REDUNDANCY CHILLER PLAN AT BUILDING 44."
     }
   ],
   "upcoming": [
@@ -3620,7 +3631,7 @@
   ],
   "dod": {
     "latest": "2026-12-04",
-    "fetched": "2026-12-06T17:12:51Z",
+    "fetched": "2026-12-06T23:17:35Z",
     "status": "ok",
     "rows": 80
   }

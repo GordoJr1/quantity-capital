@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T17:12:46Z",
+  "generated": "2026-12-07T23:17:52Z",
   "source": "USAspending API v2 spending_by_award",
   "date_type": "date_signed",
   "award_types": [
@@ -23,6 +23,42 @@
     "unlinked": 139
   },
   "awards": [
+    {
+      "date": "2026-12-07",
+      "agency": "DOD",
+      "branch": "Navy",
+      "recipient": "The Boeing Co.",
+      "ticker": "BA",
+      "amount": 10159045.0,
+      "ceiling": false,
+      "obligated": 10159045.0,
+      "mod": false,
+      "fms": true,
+      "contract": "N0001927F1063",
+      "cap_pct": 0.008,
+      "cap_asof": "2026-12-04",
+      "url": "https://www.war.gov/News/Contracts/Contract/Article/4670356/contracts-for-dec-7-2026/",
+      "description": "is awarded a $10,159,045 firm-fixed-price order (N0001927F1063) against a previously issued basic ordering agreement (N0001926G1002). This order provides contr\u2026",
+      "source": "dod_announcement"
+    },
+    {
+      "date": "2026-12-07",
+      "agency": "DOD",
+      "branch": "Army",
+      "recipient": "DRS Network & Imaging Systems LLC",
+      "ticker": "DRS",
+      "amount": 9519305.0,
+      "ceiling": false,
+      "obligated": 9519305.0,
+      "mod": false,
+      "fms": true,
+      "contract": "W91CRB-27-C-A010",
+      "cap_pct": 0.101,
+      "cap_asof": "2026-12-04",
+      "url": "https://www.war.gov/News/Contracts/Contract/Article/4670356/contracts-for-dec-7-2026/",
+      "description": "was awarded a firm-fixed-price contract for the procurement of M88A2 and M1150 ABV vehicles communication systems and engineering services. The amount of this\u2026",
+      "source": "dod_announcement"
+    },
     {
       "date": "2026-12-04",
       "agency": "DOD",
@@ -3612,9 +3648,9 @@
     }
   ],
   "dod": {
-    "latest": "2026-12-04",
-    "fetched": "2026-12-07T17:12:46Z",
+    "latest": "2026-12-07",
+    "fetched": "2026-12-07T23:17:52Z",
     "status": "ok",
-    "rows": 79
+    "rows": 81
   }
 }

@@ -49,6 +49,20 @@ class ParseAccession(unittest.TestCase):
             urls,
         )
 
+    def test_filing_dir_keeps_issuer_cik(self):
+        url = "https://www.sec.gov/Archives/edgar/data/1675149/000119312526314153/form4.xml"
+        self.assertEqual(
+            f4.filing_dir(url),
+            "https://www.sec.gov/Archives/edgar/data/1675149/000119312526314153",
+        )
+
+    def test_efts_id_names_ownership_xml(self):
+        self.assertEqual(
+            f4.xml_name_from_efts_id("0001193125-26-314153:ownership.xml"),
+            "ownership.xml",
+        )
+        self.assertEqual(f4.xml_name_from_efts_id("0001193125-26-314153:index.html"), "")
+
     def test_index_picks_wk_form4(self):
         index = {"directory": {"item": [
             {"name": "0001205268-26-000009-index.html"},
@@ -276,9 +290,9 @@ class MainExit(unittest.TestCase):
         self.assertEqual(rc, 0)
 
     def test_all_404_is_not_found(self):
-        orig = f4.fetch_bytes, f4.efts_ciks, f4.resolve_from_index
+        orig = f4.fetch_bytes, f4.efts_locate, f4.resolve_from_index
         f4.fetch_bytes = lambda u, ua: (_ for _ in ()).throw(http_error(u, 404))
-        f4.efts_ciks = lambda accn, ua: []
+        f4.efts_locate = lambda accn, ua: ([], "")
         f4.resolve_from_index = lambda *a: []
         try:
             with self.assertRaises(f4.FilingNotFound):
@@ -288,7 +302,31 @@ class MainExit(unittest.TestCase):
                 f4.fetch_filing("https://www.sec.gov/Archives/edgar/data/1/000000000126000001/x.xml", "ua")
             self.assertNotIsInstance(ctx.exception, f4.FilingNotFound)
         finally:
-            f4.fetch_bytes, f4.efts_ciks, f4.resolve_from_index = orig
+            f4.fetch_bytes, f4.efts_locate, f4.resolve_from_index = orig
+
+    def test_404_plus_helper_timeout_is_not_found(self):
+        """A missing filing stays a 404 when the index lookup times out.
+
+        That used to set the transport flag, and with nothing else fetched
+        the daily-update step exited 1.
+        """
+        orig = f4.fetch_bytes, f4.efts_locate
+
+        def fake_bytes(url, ua):
+            if url.endswith("/index.json"):
+                raise RuntimeError("fetch failed index: timed out")
+            raise http_error(url, 404)
+
+        f4.fetch_bytes = fake_bytes
+        f4.efts_locate = lambda accn, ua: ([], "")
+        try:
+            with self.assertRaises(f4.FilingNotFound):
+                f4.fetch_filing(
+                    "https://www.sec.gov/Archives/edgar/data/1193125/000119312526314153/form4.xml",
+                    "ua",
+                )
+        finally:
+            f4.fetch_bytes, f4.efts_locate = orig
 
     def test_nothing_to_fetch_exits_zero(self):
         import tempfile
@@ -310,7 +348,7 @@ class FetchFallbacks(unittest.TestCase):
 
         def fake_efts(accn, ua):
             self.assertEqual(accn, "0001062993-26-003632")
-            return ["1720424"]
+            return ["1720424"], ""
 
         seen = []
 
@@ -321,20 +359,53 @@ class FetchFallbacks(unittest.TestCase):
             raise http404(url)
 
         orig_fetch = f4.fetch_bytes
-        orig_efts = f4.efts_ciks
+        orig_efts = f4.efts_locate
         orig_index = f4.resolve_from_index
         f4.fetch_bytes = fake_bytes
-        f4.efts_ciks = fake_efts
+        f4.efts_locate = fake_efts
         f4.resolve_from_index = lambda *a, **k: []
         try:
             agent = "https://www.sec.gov/Archives/edgar/data/1062993/000106299326003632/form4.xml"
             doc = f4.fetch_filing(agent, "test@example.com")
         finally:
             f4.fetch_bytes = orig_fetch
-            f4.efts_ciks = orig_efts
+            f4.efts_locate = orig_efts
             f4.resolve_from_index = orig_index
         self.assertTrue(doc["plan"])
         self.assertTrue(any("1720424/000106299326003632" in u for u in seen))
+
+    def test_issuer_index_names_ownership_xml(self):
+        xml = (FIXTURES / "nault-10b51.xml").read_text().encode()
+        index = json.dumps({"directory": {"item": [
+            {"name": "0001193125-26-314153-index.html"},
+            {"name": "ownership.xml"},
+        ]}}).encode()
+        seen = []
+
+        def fake_bytes(url, ua):
+            seen.append(url)
+            if url.endswith("/1675149/000119312526314153/index.json"):
+                return index
+            if url.endswith("/1675149/000119312526314153/ownership.xml"):
+                return xml
+            raise http_error(url, 404)
+
+        orig_fetch = f4.fetch_bytes
+        orig_efts = f4.efts_locate
+        f4.fetch_bytes = fake_bytes
+        # No document name from EFTS: the issuer index has to supply ownership.xml.
+        f4.efts_locate = lambda accn, ua: (["1675149"], "")
+        try:
+            agent = "https://www.sec.gov/Archives/edgar/data/1193125/000119312526314153/form4.xml"
+            doc = f4.fetch_filing(agent, "ua")
+        finally:
+            f4.fetch_bytes = orig_fetch
+            f4.efts_locate = orig_efts
+        self.assertTrue(doc["url"].endswith("/1675149/000119312526314153/ownership.xml"))
+        self.assertIn(
+            "https://www.sec.gov/Archives/edgar/data/1675149/000119312526314153/index.json",
+            seen,
+        )
 
 
 if __name__ == "__main__":

@@ -626,11 +626,6 @@ def efts_locate(accn: str, ua: str) -> tuple[list[str], str]:
     return out, filename
 
 
-def efts_ciks(accn: str, ua: str) -> list[str]:
-    """Issuer / owner CIKs for an accession. Filing-agent accessions live under these."""
-    return efts_locate(accn, ua)[0]
-
-
 def urls_under_ciks(accn: str, ciks: list[str], filename: str) -> list[str]:
     digits = re.sub(r"\D", "", accn)
     if len(digits) < 18:
@@ -658,7 +653,7 @@ def _is_404(err: Exception) -> bool:
 def fetch_filing(url: str, ua: str) -> dict:
     last_err: Exception | None = None
     transport = False
-    saw_404 = False
+    transport_err: Exception | None = None
     tried = []
     index_tried: set[str] = set()
     candidates = filing_url_candidates(url)
@@ -681,10 +676,9 @@ def fetch_filing(url: str, ua: str) -> dict:
                 raise
             except Exception as efts_err:
                 last_err = efts_err
-                if _is_404(efts_err):
-                    saw_404 = True
-                else:
+                if not _is_404(efts_err):
                     transport = True
+                    transport_err = efts_err
             continue
         candidate = candidates[idx]
         idx += 1
@@ -697,8 +691,6 @@ def fetch_filing(url: str, ua: str) -> dict:
             return parse_ownership_xml(text, candidate)
         except urllib.error.HTTPError as err:
             last_err = err
-            if err.code == 404:
-                saw_404 = True
             base = filing_dir(candidate)
             if err.code == 404 and "/index.json" not in candidate and base not in index_tried:
                 index_tried.add(base)
@@ -710,23 +702,24 @@ def fetch_filing(url: str, ua: str) -> dict:
                     raise
                 except Exception as idx_err:
                     last_err = idx_err
-                    if _is_404(idx_err):
-                        saw_404 = True
-                    else:
+                    if not _is_404(idx_err):
                         transport = True
+                        transport_err = idx_err
                 continue
             if err.code == 404:
                 continue
             raise
         except (ET.ParseError, ValueError, RuntimeError) as err:
             last_err = err
-            transport = transport or isinstance(err, RuntimeError)
+            if isinstance(err, RuntimeError):
+                transport = True
+                transport_err = err
             continue
-    # A 404 means this filing is missing at the URLs we know. A timed-out
-    # index or EFTS call on the same filing is not an outage. One missing
-    # filing is logged and retried next run; it does not fail the step.
-    if transport and not saw_404:
-        raise RuntimeError(f"fetch failed {url}: {last_err}")
+    # Agent-CIK paths 404 for filing-agent accessions. That must not hide a
+    # later 429, 5xx, or timeout on the issuer path: with nothing fetched,
+    # those have to fail the step. A filing that only 404s stays not-found.
+    if transport:
+        raise RuntimeError(f"fetch failed {url}: {last_err}; transport: {transport_err}")
     raise FilingNotFound(f"fetch failed {url}: {last_err}")
 
 

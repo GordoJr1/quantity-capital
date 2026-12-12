@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-12T00:01:50+00:00",
-  "window_start": "2024-12-07",
+  "generated": "2026-12-12T00:21:52+00:00",
+  "window_start": "2024-12-10",
   "method": "One row per ticker and ISO week (Monday-Sunday) by trade date. Window is the 24 calendar months ending on the newest trade_date in either tape. Members of Congress only: chamber House or Senate (case-insensitive). White House and any other chamber drop. Politician sides: purchase=Buy, sale=Sell; exchange dropped. Insider sides: purchase=Buy, sale=Sell, sale_post=Sell; award, exercise, and exchange dropped. A politician row counts only when asset_type is exactly Stock (Stock Option, Non-Public Stock, bonds, municipals, and other types drop). Blank tickers and non-tickers (--, N/A, NA, NONE) drop. Each person is one line per side; the three largest on each side are kept.",
   "stats": {
-    "rows": 23,
-    "tickers": 15,
+    "rows": 22,
+    "tickers": 14,
     "same_side": 9,
-    "opposite": 11,
+    "opposite": 10,
     "mixed": 3
   },
   "rows": [
@@ -812,34 +812,6 @@
           "side": "Sell",
           "value": 65776,
           "trade_date": "2025-09-02"
-        }
-      ],
-      "politicians_more": 0,
-      "insiders_more": 0,
-      "match": "opposite"
-    },
-    {
-      "ticker": "FANG",
-      "week": "2025-06-16",
-      "label": "Week of Jun 16, 2025",
-      "politicians": [
-        {
-          "id": "lisa-mcclain",
-          "name": "Lisa McClain",
-          "chamber": "House",
-          "side": "Buy",
-          "amount": "$1,001–$15,000",
-          "trade_date": "2025-06-17"
-        }
-      ],
-      "insiders": [
-        {
-          "id": "meloy-charles-alvin",
-          "name": "Meloy Charles Alvin",
-          "title": "Director",
-          "side": "Sell",
-          "value": 955499.26,
-          "trade_date": "2025-06-17"
         }
       ],
       "politicians_more": 0,

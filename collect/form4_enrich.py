@@ -496,10 +496,20 @@ def retry_after_seconds(err: urllib.error.HTTPError) -> float | None:
 
 
 def filing_dir(url: str) -> str:
-    canon = canonical_form4_url(url)
-    if "/" not in canon:
+    """Directory of this URL. Keep the CIK that is already in the path.
+
+    canonical_form4_url() rebuilds a smashed tape link with the accession
+    prefix as the CIK. For Donnelley (0001193125), Workiva (0001628280), and
+    other filing agents that prefix is not the issuer. The ownership XML
+    lives under the issuer CIK. Sending the index lookup back to the agent
+    directory made the issuer index look like a repeat 404, so it was skipped.
+    """
+    parsed = urlparse(url or "")
+    path = parsed.path.rstrip("/")
+    if "/" not in path or not parsed.netloc:
         return ""
-    return canon.rsplit("/", 1)[0]
+    parent = path.rsplit("/", 1)[0]
+    return f"{parsed.scheme}://{parsed.netloc}{parent}"
 
 
 def filing_url_candidates(url: str) -> list[str]:
@@ -579,21 +589,41 @@ def fetch_bytes(url: str, ua: str) -> bytes:
     raise RuntimeError(f"fetch failed {url}: {last_err}")
 
 
-def efts_ciks(accn: str, ua: str) -> list[str]:
-    """Issuer / owner CIKs for an accession. Filing-agent accessions live under these."""
+def xml_name_from_efts_id(hit_id: str) -> str:
+    """EFTS hit ids look like ``0001193125-26-314153:ownership.xml``."""
+    if ":" not in (hit_id or ""):
+        return ""
+    name = hit_id.split(":", 1)[1].strip().lstrip("/")
+    if not name or ".." in name or "\\" in name or name.startswith("/"):
+        return ""
+    lower = name.lower()
+    if not lower.endswith(".xml") or "index" in lower:
+        return ""
+    return name
+
+
+def efts_locate(accn: str, ua: str) -> tuple[list[str], str]:
+    """Issuer/owner CIKs and the ownership XML name for an accession.
+
+    Filing-agent accessions are stored under those CIKs. The hit id carries
+    the real document name (often ownership.xml, not form4.xml).
+    """
     if not accn:
-        return []
+        return [], ""
     q = urllib.parse.quote(f'"{accn}"')
     url = f"https://efts.sec.gov/LATEST/search-index?q={q}&forms=4"
     raw = fetch_bytes(url, ua)
     data = json.loads(raw.decode("utf-8", errors="replace"))
     out: list[str] = []
+    filename = ""
     for hit in ((data.get("hits") or {}).get("hits") or []):
+        if not filename:
+            filename = xml_name_from_efts_id(str(hit.get("_id") or ""))
         for cik in ((hit.get("_source") or {}).get("ciks") or []):
             c = str(cik).lstrip("0") or "0"
             if c not in out:
                 out.append(c)
-    return out
+    return out, filename
 
 
 def urls_under_ciks(accn: str, ciks: list[str], filename: str) -> list[str]:
@@ -623,6 +653,7 @@ def _is_404(err: Exception) -> bool:
 def fetch_filing(url: str, ua: str) -> dict:
     last_err: Exception | None = None
     transport = False
+    transport_err: Exception | None = None
     tried = []
     index_tried: set[str] = set()
     candidates = filing_url_candidates(url)
@@ -632,19 +663,22 @@ def fetch_filing(url: str, ua: str) -> dict:
         if idx >= len(candidates):
             if efts_tried:
                 break
-            # Filing-agent accessions (e.g. 0001062993-*) live under the issuer CIK.
+            # Filing-agent accessions (e.g. 0001193125-*) live under the issuer CIK.
             efts_tried = True
             try:
                 accn = accession_from_url(url)
-                filename = (urlparse(url).path.rstrip("/").split("/") or [""])[-1]
-                for extra in urls_under_ciks(accn, efts_ciks(accn, ua), filename):
+                ciks, doc_name = efts_locate(accn, ua)
+                filename = doc_name or (urlparse(url).path.rstrip("/").split("/") or [""])[-1]
+                for extra in urls_under_ciks(accn, ciks, filename):
                     if extra not in candidates:
                         candidates.append(extra)
             except SecBlocked:
                 raise
             except Exception as efts_err:
                 last_err = efts_err
-                transport = transport or not _is_404(efts_err)
+                if not _is_404(efts_err):
+                    transport = True
+                    transport_err = efts_err
             continue
         candidate = candidates[idx]
         idx += 1
@@ -668,16 +702,25 @@ def fetch_filing(url: str, ua: str) -> dict:
                     raise
                 except Exception as idx_err:
                     last_err = idx_err
-                    transport = transport or not _is_404(idx_err)
+                    if not _is_404(idx_err):
+                        transport = True
+                        transport_err = idx_err
                 continue
             if err.code == 404:
                 continue
             raise
         except (ET.ParseError, ValueError, RuntimeError) as err:
             last_err = err
-            transport = transport or isinstance(err, RuntimeError)
+            if isinstance(err, RuntimeError):
+                transport = True
+                transport_err = err
             continue
-    raise (RuntimeError if transport else FilingNotFound)(f"fetch failed {url}: {last_err}")
+    # Agent-CIK paths 404 for filing-agent accessions. That must not hide a
+    # later 429, 5xx, or timeout on the issuer path: with nothing fetched,
+    # those have to fail the step. A filing that only 404s stays not-found.
+    if transport:
+        raise RuntimeError(f"fetch failed {url}: {last_err}; transport: {transport_err}")
+    raise FilingNotFound(f"fetch failed {url}: {last_err}")
 
 
 def rollup_filers(trades: list[dict], overlays: dict[str, dict]) -> dict[str, dict]:
@@ -945,8 +988,10 @@ def main(argv: list[str] | None = None) -> int:
             x=st["failed"],
         )
     )
-    # The sidecar is still written from cache; the exit code is for the caller.
-    # Filings missing from EDGAR recur every run, so only transport failures count.
+    # The sidecar is still written from cache. A single filing that 404s is
+    # logged in `failed` and retried next run; it does not fail the step.
+    # Fail only when SEC blocks the User-Agent, or every new filing died on
+    # transport and nothing was fetched (SEC unreachable).
     if blocked or (transport_failed and not fetched):
         return 1
     return 0

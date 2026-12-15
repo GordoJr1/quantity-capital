@@ -46732,7 +46732,13 @@
      "added_on": "2026-12-14"
     }
    ],
-   "exit": null,
+   "exit": {
+    "date": "2026-12-14",
+    "reason": "sale",
+    "px": 13.0,
+    "recorded_on": "2026-12-15",
+    "price_stale": false
+   },
    "pending_exit": {
     "reason": "sale",
     "trigger_filed": "2026-12-09",
@@ -46741,7 +46747,7 @@
     "exit_after": "2026-12-11",
     "seen_on": "2026-12-11"
    },
-   "status": "open",
+   "status": "closed",
    "tier_a": false,
    "regime_at_entry": "NORMAL",
    "exit_252_date": null,
@@ -47769,7 +47775,13 @@
      "ccy": "USD"
     }
    ],
-   "exit": null,
+   "exit": {
+    "date": "2026-12-14",
+    "reason": "sale",
+    "px": 66.15,
+    "recorded_on": "2026-12-15",
+    "price_stale": false
+   },
    "pending_exit": {
     "reason": "sale",
     "trigger_filed": "2026-12-10",
@@ -47778,7 +47790,7 @@
     "exit_after": "2026-12-11",
     "seen_on": "2026-12-11"
    },
-   "status": "open",
+   "status": "closed",
    "tier_a": false,
    "regime_at_entry": "NORMAL",
    "exit_252_date": null,
@@ -53166,5 +53178,5 @@
   "zerb-wendell-miles|REDRF|2026-11-02|open_market",
   "zerbin-barry-lee|MJDLF|2026-07-01|open_market"
  ],
- "last_run_date": "2026-12-14"
+ "last_run_date": "2026-12-15"
 }

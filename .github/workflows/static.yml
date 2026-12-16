@@ -19,10 +19,12 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+  # upload-pages-artifact and deploy-pages in one job race: deploy lists
+  # artifacts before the upload is visible and reports
+  # "No artifacts named github-pages were found" (actions/deploy-pages#451).
+  # Run 48295085533 uploaded artifact 16277169801, then found 0 artifacts
+  # half a second later. A later job sees the artifact after build finishes.
+  build:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
@@ -33,6 +35,13 @@ jobs:
         uses: actions/upload-pages-artifact@v3
         with:
           path: '.'
+  deploy:
+    needs: build
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5

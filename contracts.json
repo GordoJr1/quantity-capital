@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T17:12:48Z",
+  "generated": "2026-12-16T23:17:39Z",
   "source": "USAspending API v2 spending_by_award",
   "date_type": "date_signed",
   "award_types": [
@@ -23,6 +23,42 @@
     "unlinked": 158
   },
   "awards": [
+    {
+      "date": "2026-12-16",
+      "agency": "DOD",
+      "branch": "DLA",
+      "recipient": "Gentex Corp.",
+      "ticker": "GNTX",
+      "amount": 145759328.0,
+      "ceiling": false,
+      "obligated": null,
+      "mod": false,
+      "fms": false,
+      "contract": "SPE1C1-27-D-0027",
+      "cap_pct": 3.705,
+      "cap_asof": "2026-12-15",
+      "url": "https://www.war.gov/News/Contracts/Contract/Article/4679649/contracts-for-dec-16-2026/",
+      "description": "has been awarded an estimated $145,759,328 firm-fixed-price requirements contract for helmet systems and components. This was a sole-source acquisition using j\u2026",
+      "source": "dod_announcement"
+    },
+    {
+      "date": "2026-12-15",
+      "agency": "DOD",
+      "branch": "Navy",
+      "recipient": "Lockheed Martin, Rotary and Mission Systems",
+      "ticker": "LMT",
+      "amount": 57916302.0,
+      "ceiling": false,
+      "obligated": 605610.0,
+      "mod": true,
+      "fms": false,
+      "contract": "N0002419C5603",
+      "cap_pct": 0.043,
+      "cap_asof": "2026-12-15",
+      "url": "https://www.war.gov/News/Contracts/Contract/Article/4678308/contracts-for-dec-15-2026/",
+      "description": "is awarded a $57,916,302 cost-plus-incentive-fee and cost-only modification to previously awarded contract (N0002419C5603) to exercise options for Ship Self-De\u2026",
+      "source": "dod_announcement"
+    },
     {
       "date": "2026-12-14",
       "agency": "DOD",
@@ -4208,9 +4244,9 @@
     }
   ],
   "dod": {
-    "latest": "2026-12-14",
-    "fetched": "2026-12-16T17:12:48Z",
+    "latest": "2026-12-16",
+    "fetched": "2026-12-16T23:17:39Z",
     "status": "ok",
-    "rows": 106
+    "rows": 108
   }
 }

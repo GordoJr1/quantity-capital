@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T23:17:39Z",
+  "generated": "2026-12-20T12:17:19Z",
   "source": "USAspending API v2 spending_by_award",
   "date_type": "date_signed",
   "award_types": [
@@ -13,14 +13,14 @@
     "unlinked": 10000000
   },
   "window": {
-    "start": "2026-12-06",
-    "end": "2026-12-19"
+    "start": "2026-12-07",
+    "end": "2026-12-20"
   },
   "trailing_days": 365,
   "counts": {
-    "kept": 257,
-    "matched": 89,
-    "unlinked": 168
+    "kept": 263,
+    "matched": 91,
+    "unlinked": 172
   },
   "awards": [
     {
@@ -130,6 +130,28 @@
       "url": "https://www.war.gov/News/Contracts/Contract/Article/4681998/contracts-for-dec-18-2026/",
       "description": "has been awarded a $19,662,725 cost-plus-incentive-fee modification (P00144) to previously awarded contract (FA8810-18-C-0006) for procurement, build, integrat\u2026",
       "source": "dod_announcement"
+    },
+    {
+      "date": "2026-12-18",
+      "agency": "Office of Personnel Management",
+      "recipient": "ORACLE AMERICA, INC",
+      "ticker": "ORCL",
+      "amount": 2952370.0,
+      "description": "CORE HCM AGENCY TRANSITION - OPM",
+      "naics": "541512",
+      "award_id": "24322627F0004",
+      "source": "usaspending"
+    },
+    {
+      "date": "2026-12-18",
+      "agency": "Transportation",
+      "recipient": "INTERNATIONAL BUSINESS MACHINES CORPORATION",
+      "ticker": "IBM",
+      "amount": 1012326.4,
+      "description": "CLIN 1004A PORTFOLIO RATIONALIZATION",
+      "naics": "541512",
+      "award_id": "692M1527F00011",
+      "source": "usaspending"
     },
     {
       "date": "2026-12-17",
@@ -2144,248 +2166,6 @@
     },
     {
       "date": "2026-11-19",
-      "agency": "DOD",
-      "branch": "Navy",
-      "recipient": "Raytheon Co.",
-      "ticker": "RTX",
-      "amount": 7125820000.0,
-      "ceiling": true,
-      "obligated": null,
-      "n_awardees": 28,
-      "mod": false,
-      "fms": false,
-      "contract": "N6175027D1421",
-      "cap_pct": null,
-      "cap_asof": null,
-      "url": "https://www.war.gov/News/Contracts/Contract/Article/4653606/contracts-for-nov-19-2026/",
-      "description": "are awarded a combined $7,125,820,000 firm-fixed-price, fixed-price incentive (firm-target), cost-only, cost-plus-fixed-fee, and cost-plus incentive-fee, indef\u2026",
-      "source": "dod_announcement"
-    },
-    {
-      "date": "2026-11-19",
-      "agency": "DOD",
-      "branch": "Navy",
-      "recipient": "Northrop Grumman Systems Corp.",
-      "ticker": "NOC",
-      "amount": 7125820000.0,
-      "ceiling": true,
-      "obligated": null,
-      "n_awardees": 28,
-      "mod": false,
-      "fms": false,
-      "contract": "N6175027D1419",
-      "cap_pct": null,
-      "cap_asof": null,
-      "url": "https://www.war.gov/News/Contracts/Contract/Article/4653606/contracts-for-nov-19-2026/",
-      "description": "are awarded a combined $7,125,820,000 firm-fixed-price, fixed-price incentive (firm-target), cost-only, cost-plus-fixed-fee, and cost-plus incentive-fee, indef\u2026",
-      "source": "dod_announcement"
-    },
-    {
-      "date": "2026-11-19",
-      "agency": "DOD",
-      "branch": "Navy",
-      "recipient": "Lockheed Martin Corp.",
-      "ticker": "LMT",
-      "amount": 7125820000.0,
-      "ceiling": true,
-      "obligated": null,
-      "n_awardees": 28,
-      "mod": false,
-      "fms": false,
-      "contract": "N6175027D1417",
-      "cap_pct": null,
-      "cap_asof": null,
-      "url": "https://www.war.gov/News/Contracts/Contract/Article/4653606/contracts-for-nov-19-2026/",
-      "description": "are awarded a combined $7,125,820,000 firm-fixed-price, fixed-price incentive (firm-target), cost-only, cost-plus-fixed-fee, and cost-plus incentive-fee, indef\u2026",
-      "source": "dod_announcement"
-    },
-    {
-      "date": "2026-11-19",
-      "agency": "DOD",
-      "branch": "Navy",
-      "recipient": "Leidos Inc.",
-      "ticker": "LDOS",
-      "amount": 7125820000.0,
-      "ceiling": true,
-      "obligated": null,
-      "n_awardees": 28,
-      "mod": false,
-      "fms": false,
-      "contract": "N6175027D1416",
-      "cap_pct": null,
-      "cap_asof": null,
-      "url": "https://www.war.gov/News/Contracts/Contract/Article/4653606/contracts-for-nov-19-2026/",
-      "description": "are awarded a combined $7,125,820,000 firm-fixed-price, fixed-price incentive (firm-target), cost-only, cost-plus-fixed-fee, and cost-plus incentive-fee, indef\u2026",
-      "source": "dod_announcement"
-    },
-    {
-      "date": "2026-11-19",
-      "agency": "DOD",
-      "branch": "Navy",
-      "recipient": "General Dynamics Mission Systems Inc.",
-      "ticker": "GD",
-      "amount": 7125820000.0,
-      "ceiling": true,
-      "obligated": null,
-      "n_awardees": 28,
-      "mod": false,
-      "fms": false,
-      "contract": "N6175027D1411",
-      "cap_pct": null,
-      "cap_asof": null,
-      "url": "https://www.war.gov/News/Contracts/Contract/Article/4653606/contracts-for-nov-19-2026/",
-      "description": "are awarded a combined $7,125,820,000 firm-fixed-price, fixed-price incentive (firm-target), cost-only, cost-plus-fixed-fee, and cost-plus incentive-fee, indef\u2026",
-      "source": "dod_announcement"
-    },
-    {
-      "date": "2026-11-19",
-      "agency": "DOD",
-      "branch": "Navy",
-      "recipient": "General Dynamics Information Technology Inc.",
-      "ticker": "GD",
-      "amount": 7125820000.0,
-      "ceiling": true,
-      "obligated": null,
-      "n_awardees": 28,
-      "mod": false,
-      "fms": false,
-      "contract": "N6175027D1410",
-      "cap_pct": null,
-      "cap_asof": null,
-      "url": "https://www.war.gov/News/Contracts/Contract/Article/4653606/contracts-for-nov-19-2026/",
-      "description": "are awarded a combined $7,125,820,000 firm-fixed-price, fixed-price incentive (firm-target), cost-only, cost-plus-fixed-fee, and cost-plus incentive-fee, indef\u2026",
-      "source": "dod_announcement"
-    },
-    {
-      "date": "2026-11-19",
-      "agency": "DOD",
-      "branch": "Navy",
-      "recipient": "CACI Inc. Federal",
-      "ticker": "CACI",
-      "amount": 7125820000.0,
-      "ceiling": true,
-      "obligated": null,
-      "n_awardees": 28,
-      "mod": false,
-      "fms": false,
-      "contract": "N6175027D1404",
-      "cap_pct": null,
-      "cap_asof": null,
-      "url": "https://www.war.gov/News/Contracts/Contract/Article/4653606/contracts-for-nov-19-2026/",
-      "description": "are awarded a combined $7,125,820,000 firm-fixed-price, fixed-price incentive (firm-target), cost-only, cost-plus-fixed-fee, and cost-plus incentive-fee, indef\u2026",
-      "source": "dod_announcement"
-    },
-    {
-      "date": "2026-11-19",
-      "agency": "DOD",
-      "branch": "Navy",
-      "recipient": "Amentum Services Inc.",
-      "ticker": "AMTM",
-      "amount": 7125820000.0,
-      "ceiling": true,
-      "obligated": null,
-      "n_awardees": 28,
-      "mod": false,
-      "fms": false,
-      "contract": "N6175027D1402",
-      "cap_pct": null,
-      "cap_asof": null,
-      "url": "https://www.war.gov/News/Contracts/Contract/Article/4653606/contracts-for-nov-19-2026/",
-      "description": "are awarded a combined $7,125,820,000 firm-fixed-price, fixed-price incentive (firm-target), cost-only, cost-plus-fixed-fee, and cost-plus incentive-fee, indef\u2026",
-      "source": "dod_announcement"
-    },
-    {
-      "date": "2026-11-19",
-      "agency": "DOD",
-      "branch": "Navy",
-      "recipient": "Lockheed Martin Corp., Lockheed Martin Aeronautics Co.",
-      "ticker": "LMT",
-      "amount": 330602692.0,
-      "ceiling": false,
-      "obligated": 250434000.0,
-      "mod": true,
-      "fms": false,
-      "contract": "N0001925C0070",
-      "cap_pct": 0.238,
-      "cap_asof": "2026-12-18",
-      "url": "https://www.war.gov/News/Contracts/Contract/Article/4653606/contracts-for-nov-19-2026/",
-      "description": "is awarded a $330,602,692 fixed-price incentive (firm-target) modification (P00012) to a previously awarded contract (N0001925C0070). This modification adds sc\u2026",
-      "source": "dod_announcement"
-    },
-    {
-      "date": "2026-11-19",
-      "agency": "DOD",
-      "branch": "Navy",
-      "recipient": "Raytheon Co.",
-      "ticker": "RTX",
-      "amount": 120336322.0,
-      "ceiling": false,
-      "obligated": 14700000.0,
-      "mod": true,
-      "fms": true,
-      "contract": "N0002426C5403",
-      "cap_pct": 0.044,
-      "cap_asof": "2026-12-18",
-      "url": "https://www.war.gov/News/Contracts/Contract/Article/4653606/contracts-for-nov-19-2026/",
-      "description": "is awarded a $120,336,322 firm-fixed-price contract modification (P00002) to a previously awarded contract (N0002426C5403) to exercise options to procure mater\u2026",
-      "source": "dod_announcement"
-    },
-    {
-      "date": "2026-11-19",
-      "agency": "DOD",
-      "branch": "Army",
-      "recipient": "Parsons Government Services Inc.",
-      "ticker": "PSN",
-      "amount": 45728493.0,
-      "ceiling": true,
-      "obligated": null,
-      "mod": false,
-      "fms": false,
-      "contract": "W912EP-27-F-A003",
-      "cap_pct": 0.754,
-      "cap_asof": "2026-12-18",
-      "url": "https://www.war.gov/News/Contracts/Contract/Article/4653606/contracts-for-nov-19-2026/",
-      "description": "was awarded a $45,728,493 firm-fixed-price, indefinite-delivery/indefinite-quantity contract for environmental remediation services using in-situ thermal treat\u2026",
-      "source": "dod_announcement"
-    },
-    {
-      "date": "2026-11-19",
-      "agency": "DOD",
-      "branch": "Army",
-      "recipient": "Amentum Services Inc.",
-      "ticker": "AMTM",
-      "amount": 18409197.0,
-      "ceiling": false,
-      "obligated": 18409197.0,
-      "mod": true,
-      "fms": false,
-      "contract": "W58RGZ-25-C-0003",
-      "cap_pct": 0.295,
-      "cap_asof": "2026-12-18",
-      "url": "https://www.war.gov/News/Contracts/Contract/Article/4653606/contracts-for-nov-19-2026/",
-      "description": "was awarded an $18,409,197 time-and-materials modification (P00119) to contract W58RGZ-25-C-0003 for worldwide aviation maintenance support, including level-of\u2026",
-      "source": "dod_announcement"
-    },
-    {
-      "date": "2026-11-19",
-      "agency": "DOD",
-      "branch": "Navy",
-      "recipient": "Sikorsky Aircraft Corp.",
-      "ticker": "LMT",
-      "amount": 10966825.0,
-      "ceiling": false,
-      "obligated": 10966825.0,
-      "mod": false,
-      "fms": false,
-      "contract": "N0001927F1076",
-      "cap_pct": 0.008,
-      "cap_asof": "2026-12-18",
-      "url": "https://www.war.gov/News/Contracts/Contract/Article/4653606/contracts-for-nov-19-2026/",
-      "description": "is awarded a $10,966,825 cost-plus-fixed-fee and firm-fixed-price delivery order (N0001927F1076) against previously issued basic ordering agreement (N0001923G0\u2026",
-      "source": "dod_announcement"
-    },
-    {
-      "date": "2026-11-19",
       "agency": "Agriculture",
       "recipient": "TYSON FOODS INC.",
       "ticker": "TSN",
@@ -3089,8 +2869,8 @@
     {
       "ticker": "IBM",
       "name": "International Business Machines Corporation",
-      "awards": 4,
-      "trailing_total": 47767213.76
+      "awards": 5,
+      "trailing_total": 48779540.160000004
     },
     {
       "ticker": "TSN",
@@ -3183,6 +2963,12 @@
       "trailing_total": 3077310.0
     },
     {
+      "ticker": "ORCL",
+      "name": "Oracle Corporation",
+      "awards": 1,
+      "trailing_total": 2952370.0
+    },
+    {
       "ticker": "AVAV",
       "name": "AeroVironment, Inc.",
       "awards": 1,
@@ -3250,6 +3036,34 @@
     }
   ],
   "unlinked": [
+    {
+      "date": "2026-12-18",
+      "agency": "Homeland Security",
+      "recipient": "SALIENT CRGT, INC.",
+      "amount": 83628476.6,
+      "description": "NFIP IT BUSINESS PLATFORM (NIBP) PIVOT OPERATIONS & MAINTENANCE"
+    },
+    {
+      "date": "2026-12-18",
+      "agency": "Social Security Administration",
+      "recipient": "DELL MARKETING L.P.",
+      "amount": 52111811.13,
+      "description": "MICROSOFT ENTERPRISE AGREEMENT (EA) BPA - CALL ORDER FOR SUBSCRIPTION AND MAINTENANCE ON MICROSOFT EA BPA SOFTWARE."
+    },
+    {
+      "date": "2026-12-18",
+      "agency": "Homeland Security",
+      "recipient": "JAG INDUSTRIAL SERVICES, INC",
+      "amount": 23361514.0,
+      "description": "HEALY DOCKSIDE TASK ORDER ONE FOR SHIP REPAIR"
+    },
+    {
+      "date": "2026-12-18",
+      "agency": "Homeland Security",
+      "recipient": "ANDURIL INDUSTRIES, INC.",
+      "amount": 10000000.0,
+      "description": "DO #25 LATTICE INTEGRATION"
+    },
     {
       "date": "2026-12-17",
       "agency": "Veterans Affairs",
@@ -3781,114 +3595,9 @@
       "recipient": "STONEX FINANCIAL LTD",
       "amount": 28127882.58,
       "description": "SILVER RAW MATERIAL MINT MAC SILVER BULLION"
-    },
-    {
-      "date": "2026-11-10",
-      "agency": "Transportation",
-      "recipient": "CROWLEY GOVERNMENT SERVICES, INC.",
-      "amount": 24657158.8,
-      "description": "SHIP REPAIR AND SERVICE TO COMPLETE A DRY-DOCKING PERIOD."
-    },
-    {
-      "date": "2026-11-09",
-      "agency": "Health and Human Services",
-      "recipient": "NATIONAL OPINION RESEARCH CENTER",
-      "amount": 32559906.0,
-      "description": "NIS-CHILD EO 14398"
-    },
-    {
-      "date": "2026-11-09",
-      "agency": "Veterans Affairs",
-      "recipient": "ELEVATED TECHNOLOGIES SERVICES, LLC",
-      "amount": 22970490.0,
-      "description": "CLIN 0076 BASE ITEM - UNRESTRICTED PROJ 691-26-760 LOS ANGELES CALIFORNIA"
-    },
-    {
-      "date": "2026-11-09",
-      "agency": "Veterans Affairs",
-      "recipient": "ELEVATED TECHNOLOGIES SERVICES, LLC",
-      "amount": 17953760.0,
-      "description": "CLIN 0071 BASE ITEM - UNRESTRICTED PROJ 600-26-760 LONG BEACH CALIFORNIA"
     }
   ],
   "upcoming": [
-    {
-      "deadline": "2026-12-19",
-      "agency": "DEPT OF DEFENSE",
-      "description": "AN/ALR-69A Radar Warning Receiver (RWR) Countermeasure Signal Processor (CSP) Radar Receiver (RR) Engineering Services",
-      "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/d8746891f7d04d8385b7f557484e2bcb/view"
-    },
-    {
-      "deadline": "2026-12-19",
-      "agency": "DEPT OF DEFENSE",
-      "description": "Anhydrous Calcium Sulfate (USG Snow White)",
-      "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/dc369895103f470eb1be00e41f79a703/view"
-    },
-    {
-      "deadline": "2026-12-19",
-      "agency": "AGRICULTURE, DEPARTMENT OF",
-      "description": "GAOA Hells Canyon Overlook Stone Repairs",
-      "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/ce964d3c34d2402db1f74bcb78a417c2/view"
-    },
-    {
-      "deadline": "2026-12-19",
-      "agency": "STATE, DEPARTMENT OF",
-      "description": "HOTEL SERVICES FOR CONFERENCE IN MADRID, SPAIN",
-      "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/b9b7bc29ea184346bb87c4307f440df2/view"
-    },
-    {
-      "deadline": "2026-12-19",
-      "agency": "GENERAL SERVICES ADMINISTRATION",
-      "description": "Hale Boggs Fire Alarm Replacement - New Orleans",
-      "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/db74feb1e0ef4c818c2fa1ee33b270e2/view"
-    },
-    {
-      "deadline": "2026-12-19",
-      "agency": "DEPT OF DEFENSE",
-      "description": "N0038326PR0R914_FMS Repair",
-      "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/e6871d5408e14b41ba88a6b3f716e876/view"
-    },
-    {
-      "deadline": "2026-12-19",
-      "agency": "DEPT OF DEFENSE",
-      "description": "Notice of Proposed Contract Action/Notice of Intent to Sole Source Platform One Party Bus Bridge 3",
-      "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/d23c568a4578471da40a36cad8f22902/view"
-    },
-    {
-      "deadline": "2026-12-19",
-      "agency": "DEPT OF DEFENSE",
-      "description": "Siemens Repair Service - Naval Hospital Yokosuka - NHY",
-      "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/e324b049b9f14fb3ba5bd46a7f7f4a29/view"
-    },
-    {
-      "deadline": "2026-12-19",
-      "agency": "DEPT OF DEFENSE",
-      "description": "Sources Sought for NSN 1620-01-375-1503",
-      "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/ebc213c4ab6b41eeb9fa7af567acac31/view"
-    },
-    {
-      "deadline": "2026-12-19",
-      "agency": "DEPT OF DEFENSE",
-      "description": "U.S. Aegis Ashore Missile Defense System in Poland - CMAV AND SRA",
-      "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/a3c2d60a143446b4baca646a8fac730d/view"
-    },
-    {
-      "deadline": "2026-12-19",
-      "agency": "DEPT OF DEFENSE",
-      "description": "USS BLUE RIDGE (LCC-19) TGI 3819P24302-A01, Yokosuka Japan",
-      "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/34bc8d590da848b7985c01bdabea5eb5/view"
-    },
     {
       "deadline": "2026-12-20",
       "agency": "DEPT OF DEFENSE",
@@ -4241,6 +3950,13 @@
     },
     {
       "deadline": "2026-12-21",
+      "agency": "HOMELAND SECURITY, DEPARTMENT OF",
+      "description": "52000QR270002104-CGC Escanaba Controllable Pitch Propeller Diagnostic",
+      "ticker": null,
+      "notice_url": "https://sam.gov/workspace/contract/opp/432046260cb648d99b97e25f631e70d2/view"
+    },
+    {
+      "deadline": "2026-12-21",
       "agency": "DEPT OF DEFENSE",
       "description": "53--CLOGGING INDICATOR",
       "ticker": null,
@@ -4371,12 +4087,82 @@
       "description": "65--ANESTHESIA DELIVERY MO",
       "ticker": null,
       "notice_url": "https://sam.gov/workspace/contract/opp/9c19f4041463434cbe03ea1568681d5b/view"
+    },
+    {
+      "deadline": "2026-12-21",
+      "agency": "DEPT OF DEFENSE",
+      "description": "65--BATTERY,RECHARGEABLE,P",
+      "ticker": null,
+      "notice_url": "https://sam.gov/workspace/contract/opp/f70f0fa90d9045ff9da58687db773744/view"
+    },
+    {
+      "deadline": "2026-12-21",
+      "agency": "DEPT OF DEFENSE",
+      "description": "65--BURN CARE KIT,MEDICAL",
+      "ticker": null,
+      "notice_url": "https://sam.gov/workspace/contract/opp/bda431759c24452493f7865b254743ff/view"
+    },
+    {
+      "deadline": "2026-12-21",
+      "agency": "DEPT OF DEFENSE",
+      "description": "65--ELECTROSURGICAL APPARA",
+      "ticker": null,
+      "notice_url": "https://sam.gov/workspace/contract/opp/aad422cedd08411aa212fae5e24c1fc1/view"
+    },
+    {
+      "deadline": "2026-12-21",
+      "agency": "DEPT OF DEFENSE",
+      "description": "65--MONITORING SET,VASCULA",
+      "ticker": null,
+      "notice_url": "https://sam.gov/workspace/contract/opp/df15a884f37b405bafff421f10e677bb/view"
+    },
+    {
+      "deadline": "2026-12-21",
+      "agency": "VETERANS AFFAIRS, DEPARTMENT OF",
+      "description": "6530--CART, MEDICAL STORAGE",
+      "ticker": null,
+      "notice_url": "https://sam.gov/workspace/contract/opp/d2219740130248c59b8a8e053f9e9165/view"
+    },
+    {
+      "deadline": "2026-12-21",
+      "agency": "DEPT OF DEFENSE",
+      "description": "66--INDICATOR,DIGITAL D",
+      "ticker": null,
+      "notice_url": "https://sam.gov/workspace/contract/opp/e698cc091ea24a62b1412afdb23cfbb9/view"
+    },
+    {
+      "deadline": "2026-12-21",
+      "agency": "DEPT OF DEFENSE",
+      "description": "66--INDICATOR,MAGNETIC VAR",
+      "ticker": null,
+      "notice_url": "https://sam.gov/workspace/contract/opp/fae272e19f4d446a8263a4fac28a3d8c/view"
+    },
+    {
+      "deadline": "2026-12-21",
+      "agency": "DEPT OF DEFENSE",
+      "description": "66--TRANSDUCER,MOTIONAL, IN REPAIR/MODIFICATION OF",
+      "ticker": null,
+      "notice_url": "https://sam.gov/workspace/contract/opp/616428f375b744c68ab3a1f9f7f3174c/view"
+    },
+    {
+      "deadline": "2026-12-21",
+      "agency": "DEPT OF DEFENSE",
+      "description": "81--SHIPPING AND STORAGE C",
+      "ticker": null,
+      "notice_url": "https://sam.gov/workspace/contract/opp/555edceec1c54717b787de9f86af2021/view"
+    },
+    {
+      "deadline": "2026-12-21",
+      "agency": "DEPT OF DEFENSE",
+      "description": "99--ROTODOME GEARBOX, A",
+      "ticker": null,
+      "notice_url": "https://sam.gov/workspace/contract/opp/b38fdc4d2bcb40478d9008d082473542/view"
     }
   ],
   "dod": {
     "latest": "2026-12-18",
-    "fetched": "2026-12-19T23:17:39Z",
+    "fetched": "2026-12-20T12:17:19Z",
     "status": "ok",
-    "rows": 113
+    "rows": 100
   }
 }

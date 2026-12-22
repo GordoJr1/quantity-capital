@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T17:13:01Z",
+  "generated": "2026-12-22T23:17:57Z",
   "source": "USAspending API v2 spending_by_award",
   "date_type": "date_signed",
   "award_types": [
@@ -23,6 +23,96 @@
     "unlinked": 172
   },
   "awards": [
+    {
+      "date": "2026-12-22",
+      "agency": "DOD",
+      "branch": "SOCOM",
+      "recipient": "Boeing Sikorsky Aircraft Support LLC",
+      "ticker": "BA",
+      "amount": 912969580.0,
+      "ceiling": true,
+      "obligated": null,
+      "mod": false,
+      "fms": true,
+      "contract": "",
+      "cap_pct": 0.715,
+      "cap_asof": "2026-12-21",
+      "url": "https://www.war.gov/News/Contracts/Contract/Article/4684469/contracts-for-dec-22-2026/",
+      "description": "is being awarded a $912,969,580, indefinite-delivery/indefinite-quantity contract for contractor logistics support in support of U.S. Special Operations Comman\u2026",
+      "source": "dod_announcement"
+    },
+    {
+      "date": "2026-12-22",
+      "agency": "DOD",
+      "branch": "Navy",
+      "recipient": "Lockheed Martin Corp., Lockheed Martin Aeronautics Co.",
+      "ticker": "LMT",
+      "amount": 192786905.0,
+      "ceiling": false,
+      "obligated": 27477887.0,
+      "mod": true,
+      "fms": true,
+      "contract": "N0001925F2558",
+      "cap_pct": 0.137,
+      "cap_asof": "2026-12-21",
+      "url": "https://www.war.gov/News/Contracts/Contract/Article/4684469/contracts-for-dec-22-2026/",
+      "description": "is awarded a $192,786,905 firm-fixed-price, cost-plus-fixed-fee modification (P00010) to a previously issued delivery order (N0001925F2558) under a basic order\u2026",
+      "source": "dod_announcement"
+    },
+    {
+      "date": "2026-12-22",
+      "agency": "DOD",
+      "branch": "Navy",
+      "recipient": "Lockheed Martin Rotary and Mission Systems",
+      "ticker": "LMT",
+      "amount": 58395623.0,
+      "ceiling": false,
+      "obligated": 1222214.0,
+      "mod": true,
+      "fms": true,
+      "contract": "N0002424C5131",
+      "cap_pct": 0.041,
+      "cap_asof": "2026-12-21",
+      "url": "https://www.war.gov/News/Contracts/Contract/Article/4684469/contracts-for-dec-22-2026/",
+      "description": "is awarded a $58,395,623 cost-plus-incentive-fee modification to a previously awarded contract (N0002424C5131) to exercise options for AEGIS development and te\u2026",
+      "source": "dod_announcement"
+    },
+    {
+      "date": "2026-12-22",
+      "agency": "DOD",
+      "branch": "Navy",
+      "recipient": "Lockheed Martin Rotary and Mission Systems",
+      "ticker": "LMT",
+      "amount": 20104006.0,
+      "ceiling": false,
+      "obligated": 50000.0,
+      "mod": true,
+      "fms": false,
+      "contract": "N0002423C5123",
+      "cap_pct": 0.014,
+      "cap_asof": "2026-12-21",
+      "url": "https://www.war.gov/News/Contracts/Contract/Article/4684469/contracts-for-dec-22-2026/",
+      "description": "is awarded a $20,104,006 cost-plus-incentive-fee modification to a previously awarded contract (N0002423C5123) for in-service AEGIS Sustainment, Baseline 10 Sy\u2026",
+      "source": "dod_announcement"
+    },
+    {
+      "date": "2026-12-22",
+      "agency": "DOD",
+      "branch": "Navy",
+      "recipient": "General Electric Co.",
+      "ticker": "GE",
+      "amount": 20092131.0,
+      "ceiling": false,
+      "obligated": 1300000.0,
+      "mod": false,
+      "fms": true,
+      "contract": "N0042127F1025",
+      "cap_pct": 0.006,
+      "cap_asof": "2026-12-21",
+      "url": "https://www.war.gov/News/Contracts/Contract/Article/4684469/contracts-for-dec-22-2026/",
+      "description": "is awarded a $20,092,131 cost-plus-fixed-fee delivery order (N0042127F1025) under a basic ordering agreement (N0042123G0004) for T408 propulsion-system compone\u2026",
+      "source": "dod_announcement"
+    },
     {
       "date": "2026-12-21",
       "agency": "DOD",
@@ -3713,6 +3803,13 @@
     },
     {
       "deadline": "2026-12-22",
+      "agency": "VETERANS AFFAIRS, DEPARTMENT OF",
+      "description": "DA01--Inventory Management Modernization (VA-26-00056417)",
+      "ticker": null,
+      "notice_url": "https://sam.gov/workspace/contract/opp/d40178c30d8243d09d0b7a3f233989d2/view"
+    },
+    {
+      "deadline": "2026-12-22",
       "agency": "DEPT OF DEFENSE",
       "description": "DISK,COMPRESSOR,AIR",
       "ticker": null,
@@ -3990,19 +4087,12 @@
       "description": "VIDEO PROBE",
       "ticker": null,
       "notice_url": "https://sam.gov/workspace/contract/opp/e1c1b9db47b841d184bc3ccf33e61f73/view"
-    },
-    {
-      "deadline": "2026-12-22",
-      "agency": "VETERANS AFFAIRS, DEPARTMENT OF",
-      "description": "Z2LZ--626-25-104 Garage Suicide Protection",
-      "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/fcd6d0dc65c646faaf7548dbd2233957/view"
     }
   ],
   "dod": {
-    "latest": "2026-12-21",
-    "fetched": "2026-12-22T17:13:01Z",
+    "latest": "2026-12-22",
+    "fetched": "2026-12-22T23:17:57Z",
     "status": "ok",
-    "rows": 91
+    "rows": 96
   }
 }

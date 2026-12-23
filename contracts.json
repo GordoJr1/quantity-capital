@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T17:13:07Z",
+  "generated": "2026-12-23T23:17:53Z",
   "source": "USAspending API v2 spending_by_award",
   "date_type": "date_signed",
   "award_types": [
@@ -23,6 +23,78 @@
     "unlinked": 177
   },
   "awards": [
+    {
+      "date": "2026-12-23",
+      "agency": "DOD",
+      "branch": "Navy",
+      "recipient": "Microchip Technology Inc.",
+      "ticker": "MCHP",
+      "amount": 87607130.0,
+      "ceiling": true,
+      "obligated": null,
+      "mod": false,
+      "fms": false,
+      "contract": "",
+      "cap_pct": 0.243,
+      "cap_asof": "2026-12-22",
+      "url": "https://www.war.gov/News/Contracts/Contract/Article/4685694/contracts-for-dec-23-2026/",
+      "description": "is awarded $87,607,130 for a firm-fixed price, indefinite-delivery/indefinite-quantity contract (N0018927DL007) in support of the U.S. Naval Observatory (USNO)\u2026",
+      "source": "dod_announcement"
+    },
+    {
+      "date": "2026-12-23",
+      "agency": "DOD",
+      "branch": "Navy",
+      "recipient": "L3 Technologies Inc.",
+      "ticker": "LHX",
+      "amount": 49300726.0,
+      "ceiling": false,
+      "obligated": 49300726.0,
+      "mod": true,
+      "fms": false,
+      "contract": "N6134021C0023",
+      "cap_pct": 0.096,
+      "cap_asof": "2026-12-22",
+      "url": "https://www.war.gov/News/Contracts/Contract/Article/4685694/contracts-for-dec-23-2026/",
+      "description": "is awarded a $49,300,726 firm-fixed-price modification (P00015) to previously awarded contract (N6134021C0023). This modification exercises options for the pro\u2026",
+      "source": "dod_announcement"
+    },
+    {
+      "date": "2026-12-23",
+      "agency": "DOD",
+      "branch": "Navy",
+      "recipient": "Sikorsky Aircraft Corp.",
+      "ticker": "LMT",
+      "amount": 43100201.0,
+      "ceiling": false,
+      "obligated": 163248.0,
+      "mod": false,
+      "fms": false,
+      "contract": "N0001927F1011",
+      "cap_pct": 0.03,
+      "cap_asof": "2026-12-22",
+      "url": "https://www.war.gov/News/Contracts/Contract/Article/4685694/contracts-for-dec-23-2026/",
+      "description": "is awarded a $43,100,201 firm-fixed-price delivery order (N0001927F1011) against previously issued basic ordering agreement (N0001923G0002). This order procure\u2026",
+      "source": "dod_announcement"
+    },
+    {
+      "date": "2026-12-23",
+      "agency": "DOD",
+      "branch": "Air Force",
+      "recipient": "Pratt & Whitney",
+      "ticker": "RTX",
+      "amount": 13839116.0,
+      "ceiling": false,
+      "obligated": 13839116.0,
+      "mod": false,
+      "fms": false,
+      "contract": "FA8121-27-F-B012",
+      "cap_pct": 0.005,
+      "cap_asof": "2026-12-22",
+      "url": "https://www.war.gov/News/Contracts/Contract/Article/4685694/contracts-for-dec-23-2026/",
+      "description": "has been awarded a $13,839,116 firm-fixed-price delivery order (FA8121-27-F-B012) issued against a basic ordering agreement (SPE4A1-26-G-0002) for F100 turbine\u2026",
+      "source": "dod_announcement"
+    },
     {
       "date": "2026-12-22",
       "agency": "DOD",
@@ -4112,9 +4184,9 @@
     }
   ],
   "dod": {
-    "latest": "2026-12-22",
-    "fetched": "2026-12-23T17:13:06Z",
+    "latest": "2026-12-23",
+    "fetched": "2026-12-23T23:17:53Z",
     "status": "ok",
-    "rows": 96
+    "rows": 100
   }
 }

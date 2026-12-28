@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T17:15:04Z",
+  "generated": "2026-12-28T23:17:51Z",
   "source": "USAspending API v2 spending_by_award",
   "date_type": "date_signed",
   "award_types": [
@@ -23,6 +23,78 @@
     "unlinked": 187
   },
   "awards": [
+    {
+      "date": "2026-12-28",
+      "agency": "DOD",
+      "branch": "Navy",
+      "recipient": "Lockheed Martin Corp., Lockheed Martin Aeronautics Co.",
+      "ticker": "LMT",
+      "amount": 100000000.0,
+      "ceiling": true,
+      "obligated": 0.0,
+      "mod": false,
+      "fms": false,
+      "contract": "N0001927D1009",
+      "cap_pct": 0.069,
+      "cap_asof": "2026-12-24",
+      "url": "https://www.war.gov/News/Contracts/Contract/Article/4686260/contracts-for-dec-28-2026/",
+      "description": "is awarded a $100,000,000 cost-plus-fixed-fee, indefinite-delivery/indefinite-quantity contract (N0001927D1009) to provide for development and modernization se\u2026",
+      "source": "dod_announcement"
+    },
+    {
+      "date": "2026-12-28",
+      "agency": "DOD",
+      "branch": "Air Force",
+      "recipient": "Kratos Unmanned Aerial Systems, Incorporated",
+      "ticker": "KTOS",
+      "amount": 84613612.0,
+      "ceiling": false,
+      "obligated": 0.0,
+      "mod": true,
+      "fms": true,
+      "contract": "FA8678-21-D-0001",
+      "cap_pct": 1.337,
+      "cap_asof": "2026-12-24",
+      "url": "https://www.war.gov/News/Contracts/Contract/Article/4686260/contracts-for-dec-28-2026/",
+      "description": "has been awarded an $84,613,612 ceiling increase modification (P00038) to previously awarded (FA8678-21-D-0001) for the continued production of BQM-167A Air Fo\u2026",
+      "source": "dod_announcement"
+    },
+    {
+      "date": "2026-12-28",
+      "agency": "DOD",
+      "branch": "Navy",
+      "recipient": "Sikorsky Aircraft Corp.",
+      "ticker": "LMT",
+      "amount": 57716264.0,
+      "ceiling": false,
+      "obligated": 3402704.0,
+      "mod": false,
+      "fms": false,
+      "contract": "N6833527F1048",
+      "cap_pct": 0.04,
+      "cap_asof": "2026-12-24",
+      "url": "https://www.war.gov/News/Contracts/Contract/Article/4686260/contracts-for-dec-28-2026/",
+      "description": "is awarded a $57,716,264 firm-fixed-price delivery order (N6833527F1048) against a previously issued basic ordering agreement (N0001923G0002). This order provi\u2026",
+      "source": "dod_announcement"
+    },
+    {
+      "date": "2026-12-28",
+      "agency": "DOD",
+      "branch": "Navy",
+      "recipient": "General Electric Co.",
+      "ticker": "GE",
+      "amount": 14458153.0,
+      "ceiling": false,
+      "obligated": 600000.0,
+      "mod": false,
+      "fms": true,
+      "contract": "N0042127F1023",
+      "cap_pct": 0.004,
+      "cap_asof": "2026-12-24",
+      "url": "https://www.war.gov/News/Contracts/Contract/Article/4686260/contracts-for-dec-28-2026/",
+      "description": "is awarded a $14,458,153 cost-plus-fixed-fee delivery order (N0042127F1023) against a previously issued basic ordering agreement (N0042123G0004). This order pr\u2026",
+      "source": "dod_announcement"
+    },
     {
       "date": "2026-12-23",
       "agency": "DOD",
@@ -3886,9 +3958,9 @@
     }
   ],
   "dod": {
-    "latest": "2026-12-23",
-    "fetched": "2026-12-28T17:15:04Z",
+    "latest": "2026-12-28",
+    "fetched": "2026-12-28T23:17:51Z",
     "status": "ok",
-    "rows": 81
+    "rows": 85
   }
 }

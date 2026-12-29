@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T17:19:53Z",
+  "generated": "2026-12-29T23:18:26Z",
   "source": "USAspending API v2 spending_by_award",
   "date_type": "date_signed",
   "award_types": [
@@ -23,6 +23,60 @@
     "unlinked": 187
   },
   "awards": [
+    {
+      "date": "2026-12-29",
+      "agency": "DOD",
+      "branch": "Navy",
+      "recipient": "Raytheon Co.",
+      "ticker": "RTX",
+      "amount": 137444482.0,
+      "ceiling": false,
+      "obligated": 24842464.0,
+      "mod": false,
+      "fms": false,
+      "contract": "",
+      "cap_pct": 0.048,
+      "cap_asof": "2026-12-28",
+      "url": "https://www.war.gov/News/Contracts/Contract/Article/4687007/contracts-for-dec-29-2026/",
+      "description": "is awarded a not-to-exceed $137,444,482 firm-fixed-price, requirements supply contract (N0038327DUJ01) with no options for performance-based logistics support\u2026",
+      "source": "dod_announcement"
+    },
+    {
+      "date": "2026-12-29",
+      "agency": "DOD",
+      "branch": "Army",
+      "recipient": "Lockheed Martin Corp.",
+      "ticker": "LMT",
+      "amount": 69782533.0,
+      "ceiling": false,
+      "obligated": 69782533.0,
+      "mod": true,
+      "fms": false,
+      "contract": "W58RGZ-26-C-0006",
+      "cap_pct": 0.048,
+      "cap_asof": "2026-12-24",
+      "url": "https://www.war.gov/News/Contracts/Contract/Article/4687007/contracts-for-dec-29-2026/",
+      "description": "was awarded a $69,782,533 modification (P00005) to contract W58RGZ-26-C-0006 for performance-based logistics support for the AH-64 Apache Modernized Target Acq\u2026",
+      "source": "dod_announcement"
+    },
+    {
+      "date": "2026-12-29",
+      "agency": "DOD",
+      "branch": "Navy",
+      "recipient": "The Boeing Co.",
+      "ticker": "BA",
+      "amount": 9679464.0,
+      "ceiling": false,
+      "obligated": 9679464.0,
+      "mod": false,
+      "fms": false,
+      "contract": "",
+      "cap_pct": 0.008,
+      "cap_asof": "2026-12-24",
+      "url": "https://www.war.gov/News/Contracts/Contract/Article/4687007/contracts-for-dec-29-2026/",
+      "description": "is awarded a $9,679,464 firm-fixed-price delivery order under previously awarded basic ordering agreement (N0038322GYY01) for the repair of 24 trailing edge fl\u2026",
+      "source": "dod_announcement"
+    },
     {
       "date": "2026-12-28",
       "agency": "DOD",
@@ -3630,6 +3684,13 @@
     {
       "deadline": "2026-12-29",
       "agency": "DEPT OF DEFENSE",
+      "description": "C-130 Crashworthy Seats (CWS)- Request For Information",
+      "ticker": null,
+      "notice_url": "https://sam.gov/workspace/contract/opp/5f4bc6df88a54015b84809493e65a7d5/view"
+    },
+    {
+      "deadline": "2026-12-29",
+      "agency": "DEPT OF DEFENSE",
       "description": "Calibrate American Hoffman Balance Machine",
       "ticker": null,
       "notice_url": "https://sam.gov/workspace/contract/opp/cfdab1db02694a1da5b0ba7055a4275c/view"
@@ -3948,19 +4009,12 @@
       "description": "16--ACTUATOR,MECHANICAL, IN REPAIR/MODIFICATION OF",
       "ticker": null,
       "notice_url": "https://sam.gov/workspace/contract/opp/a419538026af4ed0a920656328875b16/view"
-    },
-    {
-      "deadline": "2026-12-30",
-      "agency": "DEPT OF DEFENSE",
-      "description": "16--ACTUATOR,MECHANICAL, IN REPAIR/MODIFICATION OF",
-      "ticker": null,
-      "notice_url": "https://sam.gov/workspace/contract/opp/fb2bb48fbbc141c280408efbd5584eb6/view"
     }
   ],
   "dod": {
-    "latest": "2026-12-28",
-    "fetched": "2026-12-29T17:19:53Z",
+    "latest": "2026-12-29",
+    "fetched": "2026-12-29T23:18:23Z",
     "status": "ok",
-    "rows": 85
+    "rows": 88
   }
 }

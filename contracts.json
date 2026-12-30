@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T17:15:01Z",
+  "generated": "2026-12-30T23:19:35Z",
   "source": "USAspending API v2 spending_by_award",
   "date_type": "date_signed",
   "award_types": [
@@ -23,6 +23,96 @@
     "unlinked": 190
   },
   "awards": [
+    {
+      "date": "2026-12-30",
+      "agency": "DOD",
+      "branch": "Navy",
+      "recipient": "Raytheon Co.",
+      "ticker": "RTX",
+      "amount": 548484719.0,
+      "ceiling": false,
+      "obligated": 87000800.0,
+      "mod": false,
+      "fms": false,
+      "contract": "N0001927C1019",
+      "cap_pct": 0.195,
+      "cap_asof": "2026-12-29",
+      "url": "https://www.war.gov/News/Contracts/Contract/Article/4687653/contracts-for-dec-30-2026/",
+      "description": "is awarded a $548,484,719 firm-fixed-price, incentive contract (N0001927C1019). This contract provides for the manufacture, integration, testing, and delivery\u2026",
+      "source": "dod_announcement"
+    },
+    {
+      "date": "2026-12-30",
+      "agency": "DOD",
+      "branch": "Air Force",
+      "recipient": "Sikorsky Aircraft Corp.",
+      "ticker": "LMT",
+      "amount": 293221280.0,
+      "ceiling": false,
+      "obligated": 24000000.0,
+      "mod": true,
+      "fms": false,
+      "contract": "FA8629-14-C-2403",
+      "cap_pct": 0.202,
+      "cap_asof": "2026-12-29",
+      "url": "https://www.war.gov/News/Contracts/Contract/Article/4687653/contracts-for-dec-30-2026/",
+      "description": "has been awarded a $293,221,280 unpriced, undefinitized, contract modification (P00386) to previously awarded contract FA8629-14-C-2403 for the procurement of\u2026",
+      "source": "dod_announcement"
+    },
+    {
+      "date": "2026-12-30",
+      "agency": "DOD",
+      "branch": "DLA",
+      "recipient": "General Electric Co.",
+      "ticker": "GE",
+      "amount": 169865398.0,
+      "ceiling": false,
+      "obligated": null,
+      "mod": true,
+      "fms": false,
+      "contract": "SPE4AX-21-D-9416",
+      "cap_pct": 0.046,
+      "cap_asof": "2026-12-29",
+      "url": "https://www.war.gov/News/Contracts/Contract/Article/4687653/contracts-for-dec-30-2026/",
+      "description": "has been awarded an estimated $169,865,398 modification (P00017) to a five-year three-month contract (SPE4AX-21-D-9416) with one five-year three-month option p\u2026",
+      "source": "dod_announcement"
+    },
+    {
+      "date": "2026-12-30",
+      "agency": "DOD",
+      "branch": "Navy",
+      "recipient": "Raytheon Co.",
+      "ticker": "RTX",
+      "amount": 20713834.0,
+      "ceiling": false,
+      "obligated": 10000000.0,
+      "mod": true,
+      "fms": false,
+      "contract": "N0002425C5409",
+      "cap_pct": 0.007,
+      "cap_asof": "2026-12-29",
+      "url": "https://www.war.gov/News/Contracts/Contract/Article/4687653/contracts-for-dec-30-2026/",
+      "description": "is awarded a not-to-exceed $20,713,834 firm-fixed-price undefinitized contract modification (P00012) to a previously awarded contract (N0002425C5409) for the p\u2026",
+      "source": "dod_announcement"
+    },
+    {
+      "date": "2026-12-30",
+      "agency": "DOD",
+      "branch": "Navy",
+      "recipient": "The General Dynamics Electric Boat Corp.",
+      "ticker": "GD",
+      "amount": 14848703.0,
+      "ceiling": false,
+      "obligated": null,
+      "mod": true,
+      "fms": false,
+      "contract": "N0003023C6004",
+      "cap_pct": 0.014,
+      "cap_asof": "2026-12-29",
+      "url": "https://www.war.gov/News/Contracts/Contract/Article/4687653/contracts-for-dec-30-2026/",
+      "description": "is awarded a $14,848,703 cost-plus-fixed-fee contract modification (P00018) against a previously awarded and announced contract (N0003023C6004), to provide sup\u2026",
+      "source": "dod_announcement"
+    },
     {
       "date": "2026-12-29",
       "agency": "DOD",
@@ -4012,9 +4102,9 @@
     }
   ],
   "dod": {
-    "latest": "2026-12-29",
-    "fetched": "2026-12-30T17:14:58Z",
+    "latest": "2026-12-30",
+    "fetched": "2026-12-30T23:19:35Z",
     "status": "ok",
-    "rows": 88
+    "rows": 93
   }
 }

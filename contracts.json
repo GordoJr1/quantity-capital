@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T17:13:20Z",
+  "generated": "2026-12-31T23:18:10Z",
   "source": "USAspending API v2 spending_by_award",
   "date_type": "date_signed",
   "award_types": [
@@ -23,6 +23,60 @@
     "unlinked": 194
   },
   "awards": [
+    {
+      "date": "2026-12-31",
+      "agency": "DOD",
+      "branch": "Air Force",
+      "recipient": "Science Applications International Corp. Inc.",
+      "ticker": "SAIC",
+      "amount": 88418216.0,
+      "ceiling": true,
+      "obligated": 2702100.0,
+      "mod": false,
+      "fms": false,
+      "contract": "FA7014-27-F-0001",
+      "cap_pct": 1.382,
+      "cap_asof": "2026-12-30",
+      "url": "https://www.war.gov/News/Contracts/Contract/Article/4687982/contracts-for-dec-31-2026/",
+      "description": "has been awarded an $88,418,216 firm-fixed-price, labor hour, and time-and-materials contract for A10 Strategic Plans and Policy Support Services Two. This con\u2026",
+      "source": "dod_announcement"
+    },
+    {
+      "date": "2026-12-31",
+      "agency": "DOD",
+      "branch": "Navy",
+      "recipient": "Northrop Grumman Systems Corp.",
+      "ticker": "NOC",
+      "amount": 23650333.0,
+      "ceiling": true,
+      "obligated": 500.0,
+      "mod": false,
+      "fms": false,
+      "contract": "N6449826D0006",
+      "cap_pct": 0.028,
+      "cap_asof": "2026-12-30",
+      "url": "https://www.war.gov/News/Contracts/Contract/Article/4687982/contracts-for-dec-31-2026/",
+      "description": "was awarded a $23,650,333 cost-plus-fixed-fee, indefinite-delivery/indefinite contract (N6449826D0006) for engineering and technical services to support Power\u2026",
+      "source": "dod_announcement"
+    },
+    {
+      "date": "2026-12-31",
+      "agency": "DOD",
+      "branch": "Air Force",
+      "recipient": "L3 Technologies Inc. Communication Systems-West",
+      "ticker": "LHX",
+      "amount": 18093410.0,
+      "ceiling": false,
+      "obligated": 8462000.0,
+      "mod": true,
+      "fms": false,
+      "contract": "FA8650-23-C-9311",
+      "cap_pct": 0.035,
+      "cap_asof": "2026-12-30",
+      "url": "https://www.war.gov/News/Contracts/Contract/Article/4687982/contracts-for-dec-31-2026/",
+      "description": "has been awarded an $18,093,410 modification (P00022) to previously awarded contract FA8650-23-C-9311 for the Defense Experimentation Using Commercial Space In\u2026",
+      "source": "dod_announcement"
+    },
     {
       "date": "2026-12-30",
       "agency": "DOD",
@@ -3956,9 +4010,9 @@
     }
   ],
   "dod": {
-    "latest": "2026-12-30",
-    "fetched": "2026-12-31T17:13:20Z",
+    "latest": "2026-12-31",
+    "fetched": "2026-12-31T23:18:10Z",
     "status": "ok",
-    "rows": 85
+    "rows": 88
   }
 }
